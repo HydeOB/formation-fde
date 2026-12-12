@@ -1,0 +1,34 @@
+{
+  "dossier": 13,
+  "salarie": {
+    "matricule": "AV-131",
+    "poste": "Technicien de pose",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Angers",
+    "debut": "2026-11-16",
+    "fin": "2026-11-16",
+    "motif": "Pose de cloisons"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-16",
+      "categorie": "repas",
+      "commercant": "La Cantine du Mail",
+      "montant": 16.8,
+      "detail": "1 couvert",
+      "justificatif": "dossier_13_piece_1.jpg (ticket)"
+    },
+    {
+      "date": "2026-11-16",
+      "categorie": "péage",
+      "commercant": "Autoroutes de l'Ouest",
+      "montant": 22.4,
+      "detail": "Aller-retour",
+      "justificatif": "dossier_13_piece_2.jpg (ticket)"
+    }
+  ],
+  "total": 39.2,
+  "commentaire": ""
+}

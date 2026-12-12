@@ -1,0 +1,25 @@
+[project]
+name = "formation-fde"
+version = "1.0.0"
+description = "Le projet de la formation FDE : l'agent de notes de frais d'Atelier Varenne"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=3.67",
+    "pydantic>=2.14",
+    "pandas>=3.1",
+    "langchain>=1.6",
+    "langchain-openai>=1.8",
+    "jupyterlab>=4.6",
+    "ipykernel>=7.4",
+    "pypdf>=6.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+output-format = "concise"

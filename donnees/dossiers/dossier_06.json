@@ -1,0 +1,26 @@
+{
+  "dossier": 6,
+  "salarie": {
+    "matricule": "AV-163",
+    "poste": "Acheteur",
+    "service": "Achats"
+  },
+  "deplacement": {
+    "ville": "Rennes",
+    "debut": "2026-11-09",
+    "fin": "2026-11-09",
+    "motif": "Visite du fournisseur Bois et Formes"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-09",
+      "categorie": "amende",
+      "commercant": "Trésor public",
+      "montant": 35.0,
+      "detail": "Stationnement",
+      "justificatif": "dossier_06_piece_1.jpg (avis)"
+    }
+  ],
+  "total": 35.0,
+  "commentaire": "Je n'ai pas trouvé de place"
+}

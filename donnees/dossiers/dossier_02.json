@@ -1,0 +1,34 @@
+{
+  "dossier": 2,
+  "salarie": {
+    "matricule": "AV-131",
+    "poste": "Technicien de pose",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Nantes",
+    "debut": "2026-11-04",
+    "fin": "2026-11-04",
+    "motif": "Pose de mobilier, chantier Estuaire"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-04",
+      "categorie": "péage",
+      "commercant": "Autoroutes de l'Ouest",
+      "montant": 38.6,
+      "detail": "Aller-retour",
+      "justificatif": "dossier_02_piece_1.jpg (ticket)"
+    },
+    {
+      "date": "2026-11-04",
+      "categorie": "parking",
+      "commercant": "Parking Gloriette",
+      "montant": 14.0,
+      "detail": "7 heures",
+      "justificatif": "dossier_02_piece_2.jpg (ticket)"
+    }
+  ],
+  "total": 52.6,
+  "commentaire": ""
+}

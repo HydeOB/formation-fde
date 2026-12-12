@@ -1,0 +1,27 @@
+{
+  "dossier": 28,
+  "salarie": {
+    "matricule": "AV-117",
+    "poste": "Commerciale",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Dijon",
+    "debut": "2026-11-25",
+    "fin": "2026-11-25",
+    "motif": "Déjeuner client"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-25",
+      "categorie": "repas",
+      "commercant": "Les Ducs",
+      "montant": 88.0,
+      "detail": "2 couverts",
+      "justificatif": "dossier_28_piece_1.pdf (facture)",
+      "numero_tva": "FR64300096354"
+    }
+  ],
+  "total": 88.0,
+  "commentaire": "Invité : Marc Tissot, société Burgonde Espaces"
+}

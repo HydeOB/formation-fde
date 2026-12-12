@@ -1,0 +1,35 @@
+{
+  "dossier": 3,
+  "salarie": {
+    "matricule": "AV-158",
+    "poste": "Designer",
+    "service": "Création"
+  },
+  "deplacement": {
+    "ville": "Lille",
+    "debut": "2026-11-05",
+    "fin": "2026-11-05",
+    "motif": "Salon du mobilier de bureau"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-05",
+      "categorie": "train",
+      "commercant": "Rail Voyages",
+      "montant": 62.0,
+      "detail": "Paris - Lille, aller-retour, 2de classe",
+      "justificatif": "dossier_03_piece_1.pdf (facture)",
+      "numero_tva": "FR95300000011"
+    },
+    {
+      "date": "2026-11-05",
+      "categorie": "repas",
+      "commercant": "Brasserie de la Gare",
+      "montant": 21.5,
+      "detail": "1 couvert",
+      "justificatif": "dossier_03_piece_2.jpg (ticket)"
+    }
+  ],
+  "total": 83.5,
+  "commentaire": "Déjeuner seul pendant le salon"
+}

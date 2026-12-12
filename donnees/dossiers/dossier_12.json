@@ -1,0 +1,27 @@
+{
+  "dossier": 12,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Lyon",
+    "debut": "2026-11-16",
+    "fin": "2026-11-16",
+    "motif": "Rendez-vous client"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-16",
+      "categorie": "repas",
+      "commercant": "Café des Halles",
+      "montant": 31.5,
+      "detail": "1 couvert",
+      "justificatif": "dossier_12_piece_1.jpg (ticket)",
+      "numero_ticket": "T-20931"
+    }
+  ],
+  "total": 31.5,
+  "commentaire": "Déjeuner du 16"
+}

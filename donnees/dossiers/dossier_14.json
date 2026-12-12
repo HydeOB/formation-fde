@@ -1,0 +1,27 @@
+{
+  "dossier": 14,
+  "salarie": {
+    "matricule": "AV-117",
+    "poste": "Commerciale",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Paris",
+    "debut": "2026-11-16",
+    "fin": "2026-11-16",
+    "motif": "Dîner avec un client"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-16",
+      "categorie": "repas",
+      "commercant": "Maison Colbert",
+      "montant": 108.0,
+      "detail": "2 couverts",
+      "justificatif": "dossier_14_piece_1.pdf (facture)",
+      "numero_tva": "FR04300037067"
+    }
+  ],
+  "total": 108.0,
+  "commentaire": "Dîner client"
+}

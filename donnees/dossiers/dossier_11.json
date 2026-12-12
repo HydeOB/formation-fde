@@ -1,0 +1,26 @@
+{
+  "dossier": 11,
+  "salarie": {
+    "matricule": "AV-163",
+    "poste": "Acheteur",
+    "service": "Achats"
+  },
+  "deplacement": {
+    "ville": "Lyon",
+    "debut": "2026-11-13",
+    "fin": "2026-11-13",
+    "motif": "Visite d'un atelier partenaire"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-13",
+      "categorie": "cadeau",
+      "commercant": "Parfumerie Jade",
+      "montant": 65.0,
+      "detail": "Parfum",
+      "justificatif": "dossier_11_piece_1.jpg (ticket)"
+    }
+  ],
+  "total": 65.0,
+  "commentaire": "Cadeau d'anniversaire"
+}

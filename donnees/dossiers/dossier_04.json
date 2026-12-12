@@ -1,0 +1,36 @@
+{
+  "dossier": 4,
+  "salarie": {
+    "matricule": "AV-117",
+    "poste": "Commerciale",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Bordeaux",
+    "debut": "2026-11-05",
+    "fin": "2026-11-06",
+    "motif": "Visite de deux clients"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-05",
+      "categorie": "hôtel",
+      "commercant": "Hôtel des Quais",
+      "montant": 118.0,
+      "detail": "1 nuit, petit déjeuner compris",
+      "justificatif": "dossier_04_piece_1.pdf (facture)",
+      "numero_tva": "FR18300007422"
+    },
+    {
+      "date": "2026-11-05",
+      "categorie": "train",
+      "commercant": "Rail Voyages",
+      "montant": 128.0,
+      "detail": "Paris - Bordeaux, aller-retour, 2de classe",
+      "justificatif": "dossier_04_piece_2.pdf (facture)",
+      "numero_tva": "FR95300000011"
+    }
+  ],
+  "total": 246.0,
+  "commentaire": ""
+}

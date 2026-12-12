@@ -1,0 +1,27 @@
+{
+  "dossier": 30,
+  "salarie": {
+    "matricule": "AV-117",
+    "poste": "Commerciale",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Bordeaux",
+    "debut": "2026-11-26",
+    "fin": "2026-11-27",
+    "motif": "Visite client"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-26",
+      "categorie": "hôtel",
+      "commercant": "Hôtel des Quais",
+      "montant": 134.0,
+      "detail": "1 nuit à 125 €, minibar 9 €",
+      "justificatif": "dossier_30_piece_1.pdf (facture)",
+      "numero_tva": "FR18300007422"
+    }
+  ],
+  "total": 134.0,
+  "commentaire": ""
+}

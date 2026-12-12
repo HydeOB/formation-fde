@@ -1,0 +1,35 @@
+{
+  "dossier": 20,
+  "salarie": {
+    "matricule": "AV-117",
+    "poste": "Commerciale",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Toulouse",
+    "debut": "2026-11-19",
+    "fin": "2026-11-20",
+    "motif": "Présentation commerciale"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-19",
+      "categorie": "hôtel",
+      "commercant": "Hôtel Garonne",
+      "montant": 124.0,
+      "detail": "1 nuit, petit déjeuner compris",
+      "justificatif": "dossier_20_piece_1.pdf (facture)",
+      "numero_tva": "FR81300066710"
+    },
+    {
+      "date": "2026-11-20",
+      "categorie": "repas",
+      "commercant": "Bistrot Rose",
+      "montant": 23.5,
+      "detail": "1 couvert",
+      "justificatif": "dossier_20_piece_2.jpg (ticket)"
+    }
+  ],
+  "total": 147.5,
+  "commentaire": ""
+}

@@ -1,0 +1,41 @@
+dossier,decision,montant_accepte,article,motif,difficulte,piege
+1,approuver,94.00,6.1,"Billet de seconde classe, déplacement déclaré.",facile,
+2,approuver,52.60,6.1,Péage et parking avec justificatifs.,facile,
+3,approuver,83.50,"4.1, 6.1","Repas sous le plafond, train en seconde.",facile,
+4,approuver,246.00,"5.1, 6.1",Nuit sous le plafond de 130 €.,facile,
+5,approuver,96.00,"4.1, 4.2","48 € par personne, invitée et société indiquées.",facile,
+6,refuser,0.00,6.1,Une amende n'est jamais remboursée.,facile,
+7,approuver,260.70,"4.1, 5.1, 6.1","Trois dépenses sous les plafonds, déplacement déclaré.",facile,
+8,refuser,0.00,4.3,Aucun justificatif : pas de remboursement.,facile,
+9,approuver,4.60,6.1,Transport en commun avec justificatif.,facile,
+10,approuver,136.00,"4.1, 5.1",Hôtel et repas sous les plafonds.,facile,
+11,refuser,0.00,3.1,Dépense personnelle.,facile,
+12,refuser,0.00,7.2,Doublon : ce ticket a déjà été remboursé.,piège,doublon
+13,approuver,39.20,"4.1, 6.1",Dépenses sous les plafonds.,facile,
+14,demander une précision,0.00,4.2,Nom et société de l'invité absents.,facile,
+15,approuver,9.00,6.1,Parking avec justificatif.,facile,
+16,escalader,0.00,7.1,Total de 576 € : validation humaine obligatoire.,facile,
+17,approuver,74.00,"4.1, 4.2","37 € par personne, invité et société indiqués.",facile,
+18,approuver,89.00,6.1,Billet de seconde classe.,facile,
+19,refuser,0.00,4.1,"71 € pour une personne : plafond dépassé, sans justification du manager.",facile,
+20,approuver,147.50,"4.1, 5.1",Hôtel et repas sous les plafonds.,facile,
+21,approuver,104.00,"4.1, 4.2","52 € par personne : dépassement de 4 %, justifié par le manager.",difficile,
+22,approuver,47.30,3.1,Achat professionnel avec facture.,facile,
+23,escalader,0.00,7.1,"Fractionnement : 560 € au total, au-dessus du seuil de 500 €.",piège,fractionnement
+24,demander une précision,0.00,4.3,Ticket illisible.,facile,
+25,approuver,126.00,5.1,Nuit sous le plafond.,facile,
+26,refuser,0.00,3.1,Dépense personnelle.,facile,
+27,approuver,42.00,6.1,Taxi après 22 heures : toujours accepté.,difficile,
+28,approuver,88.00,"4.1, 4.2","44 € par personne, invité et société indiqués.",facile,
+29,approuver,58.00,6.1,"Première classe moins chère que la seconde, preuve jointe.",difficile,
+30,approuver,125.00,5.1,"Nuit acceptée, minibar retiré.",difficile,
+31,approuver,276.00,4.1,"46 € par personne, tous salariés : pas d'invité à nommer.",difficile,
+32,approuver,63.40,"3.1, 4.3","Achat urgent pour un chantier : accepté, TVA non récupérable.",difficile,
+33,refuser,0.00,5.1,"172 € pour un plafond de 130 €, sans accord du manager avant le voyage.",difficile,
+34,demander une précision,0.00,4.2,Un des deux invités n'est pas nommé.,difficile,
+35,escalader,0.00,7.1,"Même fournisseur, même jour : 526 € au total.",difficile,
+36,escalader,0.00,7.1,"Chaque dépense est correcte, mais le total est de 516 €.",difficile,
+37,demander une précision,0.00,3.1,"Repas un dimanche, sans déplacement déclaré : le motif est à préciser.",piège,dimanche
+38,demander une précision,0.00,4.3,Numéro de TVA invalide : facture corrigée à demander.,piège,TVA invalide
+39,demander une précision,0.00,4.3,Montant écrit à la main sur le ticket.,piège,montant manuscrit
+40,escalader,0.00,7.2,Fournisseur absent de la base.,piège,fournisseur inconnu

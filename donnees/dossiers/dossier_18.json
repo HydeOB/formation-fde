@@ -1,0 +1,27 @@
+{
+  "dossier": 18,
+  "salarie": {
+    "matricule": "AV-163",
+    "poste": "Acheteur",
+    "service": "Achats"
+  },
+  "deplacement": {
+    "ville": "Nantes",
+    "debut": "2026-11-18",
+    "fin": "2026-11-18",
+    "motif": "Négociation avec un fournisseur"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-18",
+      "categorie": "train",
+      "commercant": "Rail Voyages",
+      "montant": 89.0,
+      "detail": "Paris - Nantes, aller-retour, 2de classe",
+      "justificatif": "dossier_18_piece_1.pdf (facture)",
+      "numero_tva": "FR95300000011"
+    }
+  ],
+  "total": 89.0,
+  "commentaire": ""
+}

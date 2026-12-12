@@ -1,0 +1,26 @@
+{
+  "dossier": 8,
+  "salarie": {
+    "matricule": "AV-146",
+    "poste": "Cheffe de chantier",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Tours",
+    "debut": "2026-11-10",
+    "fin": "2026-11-10",
+    "motif": "Réception de chantier"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-10",
+      "categorie": "repas",
+      "commercant": "Le Relais de Loire",
+      "montant": 34.0,
+      "detail": "1 couvert",
+      "justificatif": "aucun"
+    }
+  ],
+  "total": 34.0,
+  "commentaire": "Ticket perdu"
+}

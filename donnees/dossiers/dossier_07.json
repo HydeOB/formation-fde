@@ -1,0 +1,44 @@
+{
+  "dossier": 7,
+  "salarie": {
+    "matricule": "AV-117",
+    "poste": "Commerciale",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Lyon",
+    "debut": "2026-11-09",
+    "fin": "2026-11-10",
+    "motif": "Présentation de la gamme 2027 au client Novalis"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-09",
+      "categorie": "train",
+      "commercant": "Rail Voyages",
+      "montant": 112.0,
+      "detail": "Paris - Lyon, aller-retour, 2de classe",
+      "justificatif": "dossier_07_piece_1.pdf (facture)",
+      "numero_tva": "FR95300000011"
+    },
+    {
+      "date": "2026-11-09",
+      "categorie": "hôtel",
+      "commercant": "Hôtel Bellecombe",
+      "montant": 129.8,
+      "detail": "1 nuit, petit déjeuner compris. HT 118,00 € ; TVA 11,80 €",
+      "justificatif": "dossier_07_piece_2.pdf (facture)",
+      "numero_tva": "FR58300022244"
+    },
+    {
+      "date": "2026-11-10",
+      "categorie": "repas",
+      "commercant": "Café des Halles",
+      "montant": 18.9,
+      "detail": "1 couvert",
+      "justificatif": "dossier_07_piece_3.jpg (ticket)"
+    }
+  ],
+  "total": 260.7,
+  "commentaire": ""
+}

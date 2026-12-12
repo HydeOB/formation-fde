@@ -1,0 +1,26 @@
+{
+  "dossier": 9,
+  "salarie": {
+    "matricule": "AV-158",
+    "poste": "Designer",
+    "service": "Création"
+  },
+  "deplacement": {
+    "ville": "Paris",
+    "debut": "2026-11-12",
+    "fin": "2026-11-12",
+    "motif": "Rendez-vous avec un imprimeur"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-12",
+      "categorie": "transport en commun",
+      "commercant": "Métro",
+      "montant": 4.6,
+      "detail": "2 tickets",
+      "justificatif": "dossier_09_piece_1.jpg (ticket)"
+    }
+  ],
+  "total": 4.6,
+  "commentaire": ""
+}

@@ -1,0 +1,27 @@
+{
+  "dossier": 1,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Lyon",
+    "debut": "2026-11-03",
+    "fin": "2026-11-03",
+    "motif": "Rendez-vous client Bureaux du Nord"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-03",
+      "categorie": "train",
+      "commercant": "Rail Voyages",
+      "montant": 94.0,
+      "detail": "Paris - Lyon, aller-retour, 2de classe",
+      "justificatif": "dossier_01_piece_1.pdf (facture)",
+      "numero_tva": "FR95300000011"
+    }
+  ],
+  "total": 94.0,
+  "commentaire": "Aller-retour dans la journée"
+}

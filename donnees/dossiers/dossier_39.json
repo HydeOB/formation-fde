@@ -1,0 +1,26 @@
+{
+  "dossier": 39,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Lille",
+    "debut": "2026-12-03",
+    "fin": "2026-12-03",
+    "motif": "Rendez-vous client"
+  },
+  "depenses": [
+    {
+      "date": "2026-12-03",
+      "categorie": "taxi",
+      "commercant": "Taxis de la Deûle",
+      "montant": 48.0,
+      "detail": "Montant corrigé au stylo : 18 € devenu 48 €",
+      "justificatif": "dossier_39_piece_1.jpg (ticket froissé)"
+    }
+  ],
+  "total": 48.0,
+  "commentaire": "Grève des transports"
+}

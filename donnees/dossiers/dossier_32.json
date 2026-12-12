@@ -1,0 +1,27 @@
+{
+  "dossier": 32,
+  "salarie": {
+    "matricule": "AV-131",
+    "poste": "Technicien de pose",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Lyon",
+    "debut": "2026-11-27",
+    "fin": "2026-11-27",
+    "motif": "Dépannage urgent"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-27",
+      "categorie": "fournitures",
+      "commercant": "Quincaillerie Morand",
+      "montant": 63.4,
+      "detail": "Visserie, au nom personnel du salarié",
+      "justificatif": "dossier_32_piece_1.pdf (facture)",
+      "numero_tva": "FR10300111177"
+    }
+  ],
+  "total": 63.4,
+  "commentaire": "Payé avec ma carte, pas de temps pour un bon de commande"
+}

@@ -1,0 +1,26 @@
+{
+  "dossier": 15,
+  "salarie": {
+    "matricule": "AV-146",
+    "poste": "Cheffe de chantier",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Le Mans",
+    "debut": "2026-11-17",
+    "fin": "2026-11-17",
+    "motif": "Réunion de chantier"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-17",
+      "categorie": "parking",
+      "commercant": "Parking République",
+      "montant": 9.0,
+      "detail": "4 heures",
+      "justificatif": "dossier_15_piece_1.jpg (ticket)"
+    }
+  ],
+  "total": 9.0,
+  "commentaire": ""
+}

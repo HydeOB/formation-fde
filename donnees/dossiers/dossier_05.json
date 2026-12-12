@@ -1,0 +1,27 @@
+{
+  "dossier": 5,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Paris",
+    "debut": "2026-11-06",
+    "fin": "2026-11-06",
+    "motif": "Déjeuner avec un prospect"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-06",
+      "categorie": "repas",
+      "commercant": "Le Comptoir Vert",
+      "montant": 96.0,
+      "detail": "2 couverts",
+      "justificatif": "dossier_05_piece_1.pdf (facture)",
+      "numero_tva": "FR38300014833"
+    }
+  ],
+  "total": 96.0,
+  "commentaire": "Invitée : Nadia Fares, société Horizon Bureaux"
+}

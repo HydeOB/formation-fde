@@ -1,0 +1,28 @@
+{
+  "dossier": 21,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Lyon",
+    "debut": "2026-11-20",
+    "fin": "2026-11-20",
+    "motif": "Déjeuner avec le client Novalis"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-20",
+      "categorie": "repas",
+      "commercant": "Le Bouchon des Arts",
+      "montant": 104.0,
+      "detail": "2 couverts",
+      "justificatif": "dossier_21_piece_1.pdf (facture)",
+      "numero_tva": "FR04300074121"
+    }
+  ],
+  "total": 104.0,
+  "commentaire": "Invitée : Hélène Roux, société Novalis",
+  "commentaire_manager": "Client important, je valide le léger dépassement."
+}

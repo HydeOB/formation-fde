@@ -1,0 +1,26 @@
+{
+  "dossier": 26,
+  "salarie": {
+    "matricule": "AV-163",
+    "poste": "Acheteur",
+    "service": "Achats"
+  },
+  "deplacement": {
+    "ville": "Paris",
+    "debut": "2026-11-24",
+    "fin": "2026-11-24",
+    "motif": "Réunion au siège"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-24",
+      "categorie": "loisirs",
+      "commercant": "Cinéma Lumière",
+      "montant": 13.5,
+      "detail": "1 place",
+      "justificatif": "dossier_26_piece_1.jpg (ticket)"
+    }
+  ],
+  "total": 13.5,
+  "commentaire": "Après la réunion"
+}

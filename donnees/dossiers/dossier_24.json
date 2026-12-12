@@ -1,0 +1,26 @@
+{
+  "dossier": 24,
+  "salarie": {
+    "matricule": "AV-146",
+    "poste": "Cheffe de chantier",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Orléans",
+    "debut": "2026-11-23",
+    "fin": "2026-11-23",
+    "motif": "Contrôle de fin de chantier"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-23",
+      "categorie": "repas",
+      "commercant": "Le Martroi",
+      "montant": 19.0,
+      "detail": "1 couvert",
+      "justificatif": "dossier_24_piece_1.jpg (illisible)"
+    }
+  ],
+  "total": 19.0,
+  "commentaire": ""
+}

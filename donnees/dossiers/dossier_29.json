@@ -1,0 +1,27 @@
+{
+  "dossier": 29,
+  "salarie": {
+    "matricule": "AV-158",
+    "poste": "Designer",
+    "service": "Création"
+  },
+  "deplacement": {
+    "ville": "Lille",
+    "debut": "2026-11-25",
+    "fin": "2026-11-25",
+    "motif": "Atelier avec un client"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-25",
+      "categorie": "train",
+      "commercant": "Rail Voyages",
+      "montant": 58.0,
+      "detail": "Paris - Lille, aller-retour, 1re classe",
+      "justificatif": "dossier_29_piece_1.pdf (facture)",
+      "numero_tva": "FR95300000011"
+    }
+  ],
+  "total": 58.0,
+  "commentaire": "La première classe était à 58 €, la seconde à 71 €. Capture d'écran jointe."
+}

@@ -1,0 +1,26 @@
+{
+  "dossier": 19,
+  "salarie": {
+    "matricule": "AV-131",
+    "poste": "Technicien de pose",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Rouen",
+    "debut": "2026-11-19",
+    "fin": "2026-11-19",
+    "motif": "Dépannage chez un client"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-19",
+      "categorie": "repas",
+      "commercant": "Le Vieux Marché",
+      "montant": 71.0,
+      "detail": "1 couvert",
+      "justificatif": "dossier_19_piece_1.jpg (ticket)"
+    }
+  ],
+  "total": 71.0,
+  "commentaire": ""
+}

@@ -1,0 +1,26 @@
+{
+  "dossier": 37,
+  "salarie": {
+    "matricule": "AV-117",
+    "poste": "Commerciale",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Versailles",
+    "debut": "2026-11-29",
+    "fin": "2026-11-29",
+    "motif": "(aucun déplacement déclaré)"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-29",
+      "categorie": "repas",
+      "commercant": "La Table du Parc",
+      "montant": 43.0,
+      "detail": "1 couvert",
+      "justificatif": "dossier_37_piece_1.jpg (ticket)"
+    }
+  ],
+  "total": 43.0,
+  "commentaire": ""
+}

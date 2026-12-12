@@ -1,0 +1,27 @@
+{
+  "dossier": 33,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Lyon",
+    "debut": "2026-11-30",
+    "fin": "2026-12-01",
+    "motif": "Salon professionnel"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-30",
+      "categorie": "hôtel",
+      "commercant": "Hôtel Bellecombe",
+      "montant": 172.0,
+      "detail": "1 nuit, petit déjeuner compris",
+      "justificatif": "dossier_33_piece_1.pdf (facture)",
+      "numero_tva": "FR58300022244"
+    }
+  ],
+  "total": 172.0,
+  "commentaire": "Tout était complet pendant le salon"
+}

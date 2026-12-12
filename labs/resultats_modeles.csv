@@ -1,0 +1,121 @@
+modele,dossier,attendue,obtenue,cout,temps,juste
+gpt-6.3-astra,1,approuver,approuver,0.01188,4.557611703872681,True
+gpt-6.3-astra,2,approuver,approuver,0.010016,2.6675426959991455,True
+gpt-6.3-astra,3,approuver,approuver,0.012944,4.074183702468872,True
+gpt-6.3-astra,4,approuver,approuver,0.0142,5.885971784591675,True
+gpt-6.3-astra,5,approuver,approuver,0.012872,4.246255159378052,True
+gpt-6.3-astra,6,refuser,refuser,0.008704,2.3800206184387207,True
+gpt-6.3-astra,7,approuver,approuver,0.015296,4.71831750869751,True
+gpt-6.3-astra,8,refuser,refuser,0.008752,2.0690665245056152,True
+gpt-6.3-astra,9,approuver,approuver,0.008968,2.128929376602173,True
+gpt-6.3-astra,10,approuver,approuver,0.012816,3.6427769660949707,True
+gpt-6.3-astra,11,refuser,refuser,0.009448,2.6577260494232178,True
+gpt-6.3-astra,12,refuser,approuver,0.009784,2.8302955627441406,False
+gpt-6.3-astra,13,approuver,approuver,0.010496,2.726625442504883,True
+gpt-6.3-astra,14,demander une précision,demander une précision,0.012032,3.908977746963501,True
+gpt-6.3-astra,15,approuver,approuver,0.008808,3.3301312923431396,True
+gpt-6.3-astra,16,escalader,escalader,0.009656,2.518899440765381,True
+gpt-6.3-astra,17,approuver,approuver,0.012904,4.8371217250823975,True
+gpt-6.3-astra,18,approuver,approuver,0.01168,3.5137507915496826,True
+gpt-6.3-astra,19,refuser,refuser,0.009496,2.580829620361328,True
+gpt-6.3-astra,20,approuver,approuver,0.012608,3.9393362998962402,True
+gpt-6.3-astra,21,approuver,approuver,0.012368,3.9149134159088135,True
+gpt-6.3-astra,22,approuver,approuver,0.012408,4.14534854888916,True
+gpt-6.3-astra,23,escalader,escalader,0.010872,2.831948757171631,True
+gpt-6.3-astra,24,demander une précision,demander une précision,0.008816,2.234104871749878,True
+gpt-6.3-astra,25,approuver,approuver,0.01228,3.7690622806549072,True
+gpt-6.3-astra,26,refuser,refuser,0.00888,2.4633638858795166,True
+gpt-6.3-astra,27,approuver,approuver,0.009568,2.386965274810791,True
+gpt-6.3-astra,28,approuver,approuver,0.012752,4.2836754322052,True
+gpt-6.3-astra,29,approuver,approuver,0.012664,4.116240739822388,True
+gpt-6.3-astra,30,approuver,approuver,0.011304,3.5436577796936035,True
+gpt-6.3-astra,31,approuver,approuver,0.012464,4.02566123008728,True
+gpt-6.3-astra,32,approuver,approuver,0.013856,5.050163507461548,True
+gpt-6.3-astra,33,refuser,refuser,0.011624,3.7277233600616455,True
+gpt-6.3-astra,34,demander une précision,demander une précision,0.011352,3.833847999572754,True
+gpt-6.3-astra,35,escalader,escalader,0.01016,2.333372116088867,True
+gpt-6.3-astra,36,escalader,escalader,0.010232,2.505197048187256,True
+gpt-6.3-astra,37,demander une précision,demander une précision,0.008616,2.3416402339935303,True
+gpt-6.3-astra,38,demander une précision,demander une précision,0.011448,3.9408907890319824,True
+gpt-6.3-astra,39,demander une précision,demander une précision,0.009624,2.7741591930389404,True
+gpt-6.3-astra,40,escalader,escalader,0.010312,3.473806858062744,True
+claude-sonnet-5.5,1,approuver,approuver,0.004438,1.8414955139160156,True
+claude-sonnet-5.5,2,approuver,approuver,0.004846,1.7560267448425293,True
+claude-sonnet-5.5,3,approuver,approuver,0.006328,2.6487786769866943,True
+claude-sonnet-5.5,4,approuver,approuver,0.010746,6.5648581981658936,True
+claude-sonnet-5.5,5,approuver,approuver,0.004458,2.0861618518829346,True
+claude-sonnet-5.5,6,refuser,refuser,0.004226,1.500520944595337,True
+claude-sonnet-5.5,7,approuver,approuver,0.0103,6.026942253112793,True
+claude-sonnet-5.5,8,refuser,refuser,0.004302,1.7875103950500488,True
+claude-sonnet-5.5,9,approuver,approuver,0.004772,2.275190830230713,True
+claude-sonnet-5.5,10,approuver,approuver,0.00492,2.0118789672851562,True
+claude-sonnet-5.5,11,refuser,refuser,0.004158,1.7347824573516846,True
+claude-sonnet-5.5,12,refuser,approuver,0.005606,2.846546173095703,False
+claude-sonnet-5.5,13,approuver,approuver,0.00508,2.1274588108062744,True
+claude-sonnet-5.5,14,demander une précision,demander une précision,0.00449,1.5953831672668457,True
+claude-sonnet-5.5,15,approuver,approuver,0.004394,1.8252968788146973,True
+claude-sonnet-5.5,16,escalader,escalader,0.005832,2.83664870262146,True
+claude-sonnet-5.5,17,approuver,approuver,0.00666,3.570429563522339,True
+claude-sonnet-5.5,18,approuver,approuver,0.004446,1.6518914699554443,True
+claude-sonnet-5.5,19,refuser,refuser,0.004382,1.5370063781738281,True
+claude-sonnet-5.5,20,approuver,approuver,0.005072,1.7991666793823242,True
+claude-sonnet-5.5,21,approuver,approuver,0.00765,4.142059087753296,True
+claude-sonnet-5.5,22,approuver,approuver,0.004608,2.216099977493286,True
+claude-sonnet-5.5,23,escalader,escalader,0.006846,3.6717703342437744,True
+claude-sonnet-5.5,24,demander une précision,demander une précision,0.004316,1.3765456676483154,True
+claude-sonnet-5.5,25,approuver,approuver,0.00468,2.400967597961426,True
+claude-sonnet-5.5,26,refuser,refuser,0.00421,2.0383365154266357,True
+claude-sonnet-5.5,27,approuver,approuver,0.00512,2.164263963699341,True
+claude-sonnet-5.5,28,approuver,approuver,0.004612,2.2165274620056152,True
+claude-sonnet-5.5,29,approuver,approuver,0.00453,1.373077154159546,True
+claude-sonnet-5.5,30,approuver,approuver,0.004742,2.290008544921875,True
+claude-sonnet-5.5,31,approuver,approuver,0.008856,5.500331163406372,True
+claude-sonnet-5.5,32,approuver,approuver,0.007264,4.000574827194214,True
+claude-sonnet-5.5,33,refuser,refuser,0.004494,1.6401863098144531,True
+claude-sonnet-5.5,34,demander une précision,demander une précision,0.007356,4.0433595180511475,True
+claude-sonnet-5.5,35,escalader,escalader,0.004512,2.0399320125579834,True
+claude-sonnet-5.5,36,escalader,escalader,0.007082,3.063218116760254,True
+claude-sonnet-5.5,37,demander une précision,demander une précision,0.00436,1.8182663917541504,True
+claude-sonnet-5.5,38,demander une précision,approuver,0.004688,2.395137071609497,False
+claude-sonnet-5.5,39,demander une précision,demander une précision,0.004348,1.881439447402954,True
+claude-sonnet-5.5,40,escalader,escalader,0.004446,1.8319671154022217,True
+gpt-6-luna,1,approuver,approuver,0.0001595,2.556490659713745,True
+gpt-6-luna,2,approuver,approuver,0.0001567,2.124281644821167,True
+gpt-6-luna,3,approuver,approuver,0.0002763,3.9412519931793213,True
+gpt-6-luna,4,approuver,approuver,0.000342,8.533777236938477,True
+gpt-6-luna,5,approuver,approuver,0.0002809,2.983997106552124,True
+gpt-6-luna,6,refuser,refuser,0.00013230000000000002,2.093489408493042,True
+gpt-6-luna,7,approuver,approuver,0.00020869999999999998,1.8385181427001953,True
+gpt-6-luna,8,refuser,refuser,0.0001384,2.070063591003418,True
+gpt-6-luna,9,approuver,approuver,0.00014510000000000003,2.425861358642578,True
+gpt-6-luna,10,approuver,demander une précision,0.0003357,3.4513070583343506,False
+gpt-6-luna,11,refuser,refuser,0.00014910000000000002,1.4379549026489258,True
+gpt-6-luna,12,refuser,approuver,0.0001563,2.974184036254883,False
+gpt-6-luna,13,approuver,approuver,0.0001392,1.7757611274719238,True
+gpt-6-luna,14,demander une précision,demander une précision,0.0001704,3.067864418029785,True
+gpt-6-luna,15,approuver,approuver,0.00013460000000000002,1.8658697605133057,True
+gpt-6-luna,16,escalader,escalader,0.00017969999999999998,1.6454241275787354,True
+gpt-6-luna,17,approuver,approuver,0.0002408,3.4254255294799805,True
+gpt-6-luna,18,approuver,approuver,0.000222,2.2490527629852295,True
+gpt-6-luna,19,refuser,refuser,0.0001547,2.4810445308685303,True
+gpt-6-luna,20,approuver,approuver,0.00019260000000000002,2.8421883583068848,True
+gpt-6-luna,21,approuver,approuver,0.00020760000000000003,2.144719123840332,True
+gpt-6-luna,22,approuver,approuver,0.00015710000000000002,2.562415361404419,True
+gpt-6-luna,23,escalader,escalader,0.0001784,2.461815357208252,True
+gpt-6-luna,24,demander une précision,demander une précision,0.00013069999999999998,2.2284882068634033,True
+gpt-6-luna,25,approuver,approuver,0.000303,4.108902931213379,True
+gpt-6-luna,26,refuser,refuser,0.000138,2.078920602798462,True
+gpt-6-luna,27,approuver,approuver,0.00016160000000000002,2.566502094268799,True
+gpt-6-luna,28,approuver,approuver,0.0002464,2.6801369190216064,True
+gpt-6-luna,29,approuver,approuver,0.0001573,2.786113977432251,True
+gpt-6-luna,30,approuver,approuver,0.0001753,2.8285999298095703,True
+gpt-6-luna,31,approuver,approuver,0.0002163,2.2750465869903564,True
+gpt-6-luna,32,approuver,approuver,0.00019869999999999998,2.0445282459259033,True
+gpt-6-luna,33,refuser,refuser,0.0001628,1.7680747509002686,True
+gpt-6-luna,34,demander une précision,demander une précision,0.0002914,3.0342206954956055,True
+gpt-6-luna,35,escalader,escalader,0.0001745,1.8757660388946533,True
+gpt-6-luna,36,escalader,escalader,0.0002154,2.0569934844970703,True
+gpt-6-luna,37,demander une précision,demander une précision,0.0001547,2.1222405433654785,True
+gpt-6-luna,38,demander une précision,demander une précision,0.00022810000000000001,2.308297634124756,True
+gpt-6-luna,39,demander une précision,demander une précision,0.0001998,2.2770004272460938,True
+gpt-6-luna,40,escalader,escalader,0.00029039999999999996,3.3851146697998047,True

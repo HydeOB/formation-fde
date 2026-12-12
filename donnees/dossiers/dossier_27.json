@@ -1,0 +1,26 @@
+{
+  "dossier": 27,
+  "salarie": {
+    "matricule": "AV-146",
+    "poste": "Cheffe de chantier",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Marseille",
+    "debut": "2026-11-24",
+    "fin": "2026-11-25",
+    "motif": "Urgence sur un chantier"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-24",
+      "categorie": "taxi",
+      "commercant": "Taxi Phocéen",
+      "montant": 42.0,
+      "detail": "Gare - hôtel, 23 h 10",
+      "justificatif": "dossier_27_piece_1.jpg (ticket)"
+    }
+  ],
+  "total": 42.0,
+  "commentaire": "Arrivée tardive du train"
+}

@@ -1,0 +1,27 @@
+{
+  "dossier": 40,
+  "salarie": {
+    "matricule": "AV-163",
+    "poste": "Acheteur",
+    "service": "Achats"
+  },
+  "deplacement": {
+    "ville": "Metz",
+    "debut": "2026-12-04",
+    "fin": "2026-12-04",
+    "motif": "Achat pour un prototype"
+  },
+  "depenses": [
+    {
+      "date": "2026-12-04",
+      "categorie": "fournitures",
+      "commercant": "Lorraine Négoce Express",
+      "montant": 385.0,
+      "detail": "Panneaux et quincaillerie",
+      "justificatif": "dossier_40_piece_1.pdf (facture)",
+      "numero_tva": "FR87300140820"
+    }
+  ],
+  "total": 385.0,
+  "commentaire": "Nouveau fournisseur"
+}

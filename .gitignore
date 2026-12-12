@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+lot.db
+donnees/lot_mars/

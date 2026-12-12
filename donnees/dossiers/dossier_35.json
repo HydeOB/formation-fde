@@ -1,0 +1,36 @@
+{
+  "dossier": 35,
+  "salarie": {
+    "matricule": "AV-158",
+    "poste": "Designer",
+    "service": "Création"
+  },
+  "deplacement": {
+    "ville": "Paris",
+    "debut": "2026-12-01",
+    "fin": "2026-12-01",
+    "motif": "Séance photo de la gamme 2027"
+  },
+  "depenses": [
+    {
+      "date": "2026-12-01",
+      "categorie": "location",
+      "commercant": "Studio Blanc",
+      "montant": 490.0,
+      "detail": "Location d'un studio, 1 journée",
+      "justificatif": "dossier_35_piece_1.pdf (facture)",
+      "numero_tva": "FR27300118587"
+    },
+    {
+      "date": "2026-12-01",
+      "categorie": "repas",
+      "commercant": "Studio Blanc",
+      "montant": 36.0,
+      "detail": "Plateau repas, 1 couvert",
+      "justificatif": "dossier_35_piece_2.pdf (facture)",
+      "numero_tva": "FR27300118587"
+    }
+  ],
+  "total": 526.0,
+  "commentaire": ""
+}

@@ -1,0 +1,27 @@
+{
+  "dossier": 17,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Lille",
+    "debut": "2026-11-18",
+    "fin": "2026-11-18",
+    "motif": "Rendez-vous client Bureaux du Nord"
+  },
+  "depenses": [
+    {
+      "date": "2026-11-18",
+      "categorie": "repas",
+      "commercant": "L'Estaminet",
+      "montant": 74.0,
+      "detail": "2 couverts",
+      "justificatif": "dossier_17_piece_1.pdf (facture)",
+      "numero_tva": "FR61300059299"
+    }
+  ],
+  "total": 74.0,
+  "commentaire": "Invité : Paul Leroy, société Bureaux du Nord"
+}

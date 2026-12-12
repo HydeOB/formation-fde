@@ -1,0 +1,44 @@
+{
+  "dossier": 36,
+  "salarie": {
+    "matricule": "AV-117",
+    "poste": "Commerciale",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Nice",
+    "debut": "2026-12-01",
+    "fin": "2026-12-03",
+    "motif": "Salon et rendez-vous clients"
+  },
+  "depenses": [
+    {
+      "date": "2026-12-01",
+      "categorie": "avion",
+      "commercant": "Compagnie Azur",
+      "montant": 236.0,
+      "detail": "Paris - Nice, aller-retour, économique",
+      "justificatif": "dossier_36_piece_1.pdf (facture)",
+      "numero_tva": "FR21300044477"
+    },
+    {
+      "date": "2026-12-01",
+      "categorie": "hôtel",
+      "commercant": "Hôtel des Palmiers",
+      "montant": 256.0,
+      "detail": "2 nuits à 128 €",
+      "justificatif": "dossier_36_piece_2.pdf (facture)",
+      "numero_tva": "FR47300125998"
+    },
+    {
+      "date": "2026-12-02",
+      "categorie": "repas",
+      "commercant": "Chez Rosa",
+      "montant": 24.0,
+      "detail": "1 couvert",
+      "justificatif": "dossier_36_piece_3.jpg (ticket)"
+    }
+  ],
+  "total": 516.0,
+  "commentaire": ""
+}
