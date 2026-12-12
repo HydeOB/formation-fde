@@ -1,0 +1,25 @@
+{
+  "facture": 4,
+  "vendeur": "Vernis et Cie",
+  "ville": "Tours",
+  "siren_vendeur": "300240029",
+  "numero_tva": "FR33300240029",
+  "client": "Atelier Varenne",
+  "siren_client": "",
+  "numero": "VC-1208",
+  "date": "2026-11-13",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-404",
+  "lignes": [
+    {
+      "designation": "Vernis mat à l'eau, bidon de 5 L",
+      "quantite": 8,
+      "prix_unitaire": 46
+    }
+  ],
+  "total_ht": 368,
+  "tva": 73.6,
+  "total_ttc": 441.6,
+  "iban": "FR76 0000 0000 0400 0000 0000 041",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

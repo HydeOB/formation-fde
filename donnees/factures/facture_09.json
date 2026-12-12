@@ -1,0 +1,25 @@
+{
+  "facture": 9,
+  "vendeur": "Atelier Brun, Tapissier",
+  "ville": "Angers",
+  "siren_vendeur": "300270058",
+  "numero_tva": "",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "AB-1243",
+  "date": "2026-11-01",
+  "nature_operation": "services",
+  "bon_de_commande": "BC-2026-409",
+  "lignes": [
+    {
+      "designation": "Garnissage de 6 fauteuils",
+      "quantite": 6,
+      "prix_unitaire": 75
+    }
+  ],
+  "total_ht": 450,
+  "tva": 0,
+  "total_ttc": 450,
+  "iban": "FR76 0000 0000 0700 0000 0000 079",
+  "note_bas_de_page": "Article 293 B du CGI : TVA non applicable."
+}

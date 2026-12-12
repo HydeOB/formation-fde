@@ -1,0 +1,36 @@
+{
+  "dossier": 42,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Lyon",
+    "debut": "2027-01-04",
+    "fin": "2027-01-07",
+    "motif": "Salon professionnel"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-04",
+      "categorie": "hôtel",
+      "commercant": "Hôtel Bellecombe",
+      "montant": 384.0,
+      "detail": "3 nuits à 128 €",
+      "justificatif": "dossier_42_piece_1 (facture)",
+      "numero_tva": "FR58300022244"
+    },
+    {
+      "date": "2027-01-04",
+      "categorie": "train",
+      "commercant": "Rail Voyages",
+      "montant": 98.0,
+      "detail": "Paris - Lyon, aller-retour, 2de classe",
+      "justificatif": "dossier_42_piece_2 (facture)",
+      "numero_tva": "FR95300000011"
+    }
+  ],
+  "total": 482.0,
+  "commentaire": ""
+}

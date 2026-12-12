@@ -1,0 +1,25 @@
+{
+  "facture": 30,
+  "vendeur": "Outillage Champenois",
+  "ville": "Reims",
+  "siren_vendeur": "300133409",
+  "numero_tva": "FR67300133409",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "OC-1390",
+  "date": "2026-12-12",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-430",
+  "lignes": [
+    {
+      "designation": "Mèches à bois, coffret",
+      "quantite": 16,
+      "prix_unitaire": 23
+    }
+  ],
+  "total_ht": 368,
+  "tva": 73.6,
+  "total_ttc": 441.6,
+  "iban": "FR76 0000 0000 0900 0000 0000 092",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

@@ -1,0 +1,25 @@
+{
+  "facture": 8,
+  "vendeur": "Tissus Marceau",
+  "ville": "Roubaix",
+  "siren_vendeur": "300081532",
+  "numero_tva": "FR24300081532",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "TM-1236",
+  "date": "2026-11-25",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-408",
+  "lignes": [
+    {
+      "designation": "Velours vert sapin, au mètre",
+      "quantite": 35,
+      "prix_unitaire": 26
+    }
+  ],
+  "total_ht": 910,
+  "tva": 182.0,
+  "total_ttc": 1092.0,
+  "iban": "FR76 0000 0000 9900 0000 0000 991",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

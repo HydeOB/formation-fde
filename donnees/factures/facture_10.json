@@ -1,0 +1,25 @@
+{
+  "facture": 10,
+  "vendeur": "Imprimerie du Canal",
+  "ville": "Pantin",
+  "siren_vendeur": "300280066",
+  "numero_tva": "FR72300280066",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "IC-1250",
+  "date": "2026-11-04",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-410",
+  "lignes": [
+    {
+      "designation": "Catalogue gamme 2027, 64 pages",
+      "quantite": 500,
+      "prix_unitaire": 1.9
+    }
+  ],
+  "total_ht": 950.0,
+  "tva": 190.0,
+  "total_ttc": 1140.0,
+  "iban": "FR76 0000 0000 0800 0000 0000 086",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

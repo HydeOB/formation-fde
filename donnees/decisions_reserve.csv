@@ -1,0 +1,21 @@
+dossier,decision,article,total,lignes
+41,approuver,6.1,96.0,1
+42,approuver,"5.1, 6.1",482.0,2
+43,approuver,"5.1, 6.1",487.0,2
+44,approuver,"4.1, 6.1",166.5,12
+45,approuver,"4.1, 6.1",199.2,12
+46,refuser,4.1,212.0,12
+47,approuver,"4.1, 4.2",104.0,1
+48,demander une précision,4.2,88.0,1
+49,refuser,6.1,99.0,2
+50,refuser,4.3,27.0,1
+51,escalader,7.1,620.0,2
+52,escalader,7.1,546.0,2
+53,escalader,7.2,342.0,1
+54,approuver,"4.1, 5.1",145.0,2
+55,refuser,5.1,168.0,1
+56,demander une précision,3.1,34.0,1
+57,demander une précision,4.3,21.0,1
+58,approuver,6.1,38.0,1
+59,approuver,4.1,53.0,1
+60,approuver,"4.1, 5.1, 6.1",494.5,3

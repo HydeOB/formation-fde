@@ -4,3 +4,10 @@ __pycache__/
 .ipynb_checkpoints/
 lot.db
 donnees/lot_mars/
+sauvegardes.db
+base_vecteurs.npy
+journal.db
+pourquoi_*.html
+passerelle/paiements.db
+passerelle/journal_passerelle.csv
+labs/*.db

@@ -1,0 +1,27 @@
+{
+  "dossier": 41,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Lyon",
+    "debut": "2027-01-04",
+    "fin": "2027-01-04",
+    "motif": "Rendez-vous client"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-04",
+      "categorie": "train",
+      "commercant": "Rail Voyages",
+      "montant": 96.0,
+      "detail": "Paris - Lyon, aller-retour, 2de classe",
+      "justificatif": "dossier_41_piece_1 (facture)",
+      "numero_tva": "FR95300000011"
+    }
+  ],
+  "total": 96.0,
+  "commentaire": ""
+}

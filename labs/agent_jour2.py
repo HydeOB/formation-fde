@@ -51,4 +51,5 @@ agent = create_agent(modele, tools=[lire_article, plafond_repas, chercher_doublo
                      system_prompt=consigne, response_format=ProviderStrategy(Decision))
 
 def message(numero):
-    return {"messages": [{"role": "user", "content": lire(f"dossiers/dossier_{numero:02d}.json")}]}
+    dossier = "dossiers" if numero <= 40 else "reserve"
+    return {"messages": [{"role": "user", "content": lire(f"{dossier}/dossier_{numero:02d}.json")}]}

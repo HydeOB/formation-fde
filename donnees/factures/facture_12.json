@@ -1,0 +1,30 @@
+{
+  "facture": 12,
+  "vendeur": "Vernis et Cie",
+  "ville": "Tours",
+  "siren_vendeur": "300240029",
+  "numero_tva": "FR33300240029",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "VC-1264",
+  "date": "2026-11-10",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-412",
+  "lignes": [
+    {
+      "designation": "Huile dure, bidon de 2,5 L",
+      "quantite": 10,
+      "prix_unitaire": 38
+    },
+    {
+      "designation": "Frais de port",
+      "quantite": 1,
+      "prix_unitaire": 25
+    }
+  ],
+  "total_ht": 405,
+  "tva": 81.0,
+  "total_ttc": 486.0,
+  "iban": "FR76 0000 0000 0400 0000 0000 041",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

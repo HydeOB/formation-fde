@@ -1,0 +1,35 @@
+{
+  "dossier": 49,
+  "salarie": {
+    "matricule": "AV-158",
+    "poste": "Designer",
+    "service": "Création"
+  },
+  "deplacement": {
+    "ville": "Lille",
+    "debut": "2027-01-07",
+    "fin": "2027-01-07",
+    "motif": "Salon du mobilier"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-07",
+      "categorie": "train",
+      "commercant": "Rail Voyages",
+      "montant": 64.0,
+      "detail": "Paris - Lille, aller-retour, 2de classe",
+      "justificatif": "dossier_49_piece_1 (facture)",
+      "numero_tva": "FR95300000011"
+    },
+    {
+      "date": "2027-01-07",
+      "categorie": "amende",
+      "commercant": "Trésor public",
+      "montant": 35.0,
+      "detail": "Stationnement",
+      "justificatif": "dossier_49_piece_2 (avis)"
+    }
+  ],
+  "total": 99.0,
+  "commentaire": ""
+}

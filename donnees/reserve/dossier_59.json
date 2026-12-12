@@ -1,0 +1,26 @@
+{
+  "dossier": 59,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Dijon",
+    "debut": "2027-01-15",
+    "fin": "2027-01-15",
+    "motif": "Rendez-vous client"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-15",
+      "categorie": "repas",
+      "commercant": "Le Cellier",
+      "montant": 53.0,
+      "detail": "1 couvert",
+      "justificatif": "dossier_59_piece_1 (ticket)"
+    }
+  ],
+  "total": 53.0,
+  "commentaire": "Dépassement justifié par écrit par le manager, message joint"
+}

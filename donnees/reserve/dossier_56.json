@@ -1,0 +1,26 @@
+{
+  "dossier": 56,
+  "salarie": {
+    "matricule": "AV-158",
+    "poste": "Designer",
+    "service": "Création"
+  },
+  "deplacement": {
+    "ville": "Paris",
+    "debut": "2027-01-14",
+    "fin": "2027-01-14",
+    "motif": "(aucun déplacement déclaré)"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-14",
+      "categorie": "repas",
+      "commercant": "Brasserie Voltaire",
+      "montant": 34.0,
+      "detail": "1 couvert",
+      "justificatif": "dossier_56_piece_1 (ticket)"
+    }
+  ],
+  "total": 34.0,
+  "commentaire": ""
+}

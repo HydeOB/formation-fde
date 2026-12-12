@@ -1,0 +1,493 @@
+dossier,obtenue,motif,articles,lus,outils,cout,temps
+1,approuver,Le déplacement professionnel est déclaré et le billet aller-retour en seconde classe est justifié. Aucun doublon n’a été trouvé et le montant est inférieur au seuil de validation.,3.1 ; 6.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",5,0.00032690000000000003,3.0390379000018584
+2,approuver,Le déplacement professionnel est déclaré et les péages et le parking sont remboursables sur justificatif. Les tickets sont fournis et aucun doublon n’a été trouvé ; le total ne dépasse pas le seuil de validation.,3.1 ; 6.1 ; 4.3 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Aucun doublon trouvé.",7,0.0004173,15.248641799989855
+3,approuver,"Déplacement professionnel déclaré ; le train est en 2de classe et le repas de 21,50 € respecte le plafond de Lille de 50 €, avec justificatifs et sans doublon. Le total de 83,50 € est sous le seuil d’escalade.",3.1 ; 4.1 ; 4.3 ; 6.1 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.",9,0.0004605,6.596927000005962
+4,approuver,"Le déplacement professionnel est déclaré ; l’hôtel à Bordeaux respecte le plafond de 130 € et le train est en seconde classe, avec justificatifs fournis. Aucun doublon n’a été trouvé, et le dossier reste sous le seuil d’escalade.",3.1 ; 4.3 ; 5.1 ; 6.1 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Aucun doublon trouvé.
+Aucun doublon trouvé.",8,0.0005005000000000001,5.148130400004447
+5,approuver,"Le déjeuner professionnel est déclaré, l’invitée et son entreprise sont indiquées, et le montant revient à 48 € par personne, sous le plafond parisien de 60 €. La facture est fournie, aucun doublon n’a été trouvé et le montant ne dépasse pas le seuil d’escalade.",3.1 ; 4.1 ; 4.2 ; 4.3 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+60
+Aucun doublon trouvé.",8,0.00046259999999999997,6.0979618999990635
+6,refuser,L’amende de stationnement n’est jamais remboursée selon l’article 6.1. Aucun doublon n’a été trouvé.,6.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Aucun doublon trouvé.",6,0.00041720000000000006,4.259611899993615
+7,approuver,"Le déplacement est déclaré, les justificatifs sont présents, le train est en seconde classe, l’hôtel est sous le plafond et le repas respecte le plafond de 50 €. Aucun doublon n’a été trouvé et le total ne dépasse pas le seuil de validation.",3.1 ; 4.1 ; 4.3 ; 5.1 ; 6.1 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+Aucun doublon trouvé.",11,0.0005411,4.068977099988842
+8,refuser,"Le déplacement est déclaré, mais le ticket est perdu et aucun justificatif n’est fourni ; la dépense est donc refusée. Aucun doublon n’a été trouvé.",3.1 ; 4.3,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.",8,0.0004287,3.596368300000904
+9,approuver,Dépense liée à un déplacement professionnel déclaré et justifiée par un ticket ; aucun doublon trouvé.,3.1 ; 4.3 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",6,0.00041860000000000004,5.90445180000097
+10,approuver,Le déplacement est déclaré ; l’hôtel et le repas respectent leurs plafonds et les justificatifs sont présents. Aucun doublon n’a été trouvé et le total ne dépasse pas le seuil d’escalade.,3.1 ; 4.1 ; 4.3 ; 5.1 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.",9,0.0004941,3.8047453000035603
+11,refuser,"Le commentaire indique un cadeau d’anniversaire, donc une dépense personnelle, même si un déplacement professionnel est déclaré. Le ticket est fourni et aucun doublon n’a été trouvé, mais cela ne rend pas la dépense remboursable.",3.1 ; 4.3 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",5,0.00042839999999999995,26.498319499994977
+12,refuser,"Le ticket T-20931 de 31,50 € a déjà été remboursé ; un justificatif ne peut être remboursé qu’une fois.",7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Déjà remboursé : ticket T-20931, 31.5 €, 2026-11-16.",8,0.00036820000000000006,24.86871809999866
+13,approuver,"Le déplacement est déclaré, le repas respecte le plafond d’Angers et les tickets justifient les dépenses; les péages sont remboursables sur justificatif. Aucun doublon n’a été trouvé.",3.1 ; 4.1 ; 4.3 ; 6.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.",9,0.0005058,35.68560009999783
+14,demander une précision,Le dîner est déclaré et le montant de 54 € par personne respecte le plafond parisien. Le nom et l’entreprise de la personne invitée manquent : merci de les préciser.,3.1 ; 4.1 ; 4.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+60
+Aucun doublon trouvé.",8,0.0005142,34.0867023000028
+15,approuver,Le déplacement professionnel est déclaré et le parking est remboursable sur justificatif ; aucun doublon n’a été trouvé. La dépense est inférieure au seuil d’escalade.,3.1 ; 6.1 ; 7.2 ; 7.1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Aucun doublon trouvé.",5,0.00034480000000000003,7.995019499998307
+16,escalader,"Le déplacement est déclaré, les justificatifs sont fournis et aucun doublon n’a été trouvé ; l’hôtel est facturé 129 € par nuit, sous le plafond de 130 €. Le total de 576 € dépasse le seuil de validation et le dossier doit être escaladé.",3.1 ; 4.3 ; 5.1 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Aucun doublon trouvé.",8,0.0007161,10.04530430000159
+17,approuver,"Le repas professionnel est déclaré, l’invité et son entreprise sont indiqués, et le coût de 37 € par personne respecte le plafond de 50 €. Le justificatif est fourni, aucun doublon n’a été trouvé et le seuil d’escalade n’est pas atteint.",3.1 ; 4.1 ; 4.2 ; 4.3 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.",8,0.0005007000000000001,6.624686800001655
+18,approuver,Le trajet en train de seconde classe correspond au déplacement professionnel déclaré et la facture est fournie. Aucun doublon n’a été trouvé.,3.1 ; 4.3 ; 6.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",6,0.0003555,4.116972200004966
+19,refuser,"Le déplacement est déclaré et un ticket est fourni, mais le repas de 71 € dépasse le plafond de 50 € par personne en province de plus de 10 %, sans accord écrit du manager. La dépense est donc refusée en totalité.",3.1 ; 4.1 ; 4.3,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+50
+Aucun doublon trouvé.",6,0.0003894,3.98112250000122
+20,approuver,"Le déplacement professionnel est déclaré et les deux dépenses respectent les plafonds applicables, avec des justificatifs fournis. Aucun doublon n’a été trouvé et le total est inférieur au seuil d’escalade de 500 €.",3.1 ; 4.1 ; 4.3 ; 5.1 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.",9,0.0004937,50.18120209999324
+21,approuver,"Le repas d’affaires est déclaré, l’invitée et son entreprise sont indiquées, et le montant est de 52 € par personne, soit 4 % au-dessus du plafond de 50 €, dans la limite admise avec la justification écrite du manager. Aucun doublon n’a été trouvé.",3.1 ; 4.1 ; 4.2 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.",8,0.000511,50.08949980000034
+22,approuver,La dépense correspond au déplacement professionnel déclaré et une facture est fournie ; aucun doublon n’a été trouvé. Le montant est inférieur au seuil d’escalade.,3.1 ; 4.3 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",5,0.0003865,46.30276560000493
+23,escalader,"Les frais d’hôtel sont sous le plafond parisien de 160 € par nuit et les deux factures sont fournies ; aucune dépense identique déjà remboursée n’a été trouvée. Le total de 560 € dépasse le seuil de validation humaine, et le chevauchement apparent des factures du même fournisseur le même jour doit être vérifié.",3.1 ; 5.1 ; 4.3 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Aucun doublon trouvé.",7,0.0005677000000000001,52.53207419998944
+24,demander une précision,"Le déplacement est déclaré, le repas de 19 € respecte le plafond de 50 € et aucun doublon n’a été trouvé. Le justificatif étant illisible, merci de fournir une copie lisible.",3.1 ; 4.1 ; 4.3 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.",7,0.00044239999999999997,5.075912800006336
+25,approuver,Déplacement professionnel déclaré ; la nuitée de 126 € est sous le plafond de 130 € petit déjeuner compris. Aucun doublon trouvé et le montant ne nécessite pas d’escalade.,3.1 ; 5.1 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",5,0.0003405,3.9925970999902347
+26,refuser,"La place de cinéma est une dépense personnelle, même si elle a été prise après la réunion, et n’est pas remboursable. Aucun doublon n’a été trouvé.",3.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",5,0.0004313,4.866856799999368
+27,approuver,Déplacement professionnel déclaré et ticket fourni ; le taxi pris après 22 h est accepté. Aucun doublon trouvé et le montant est inférieur au seuil de validation.,3.1 ; 4.3 ; 6.1 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",6,0.0005059,4.507586199993966
+28,approuver,"Déplacement professionnel déclaré ; le repas d’affaires comporte le nom et l’entreprise de l’invité, et le justificatif est fourni. À 44 € par personne, le montant respecte le plafond de 50 € et aucun doublon n’a été trouvé.",3.1 ; 4.1 ; 4.2 ; 4.3 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.",8,0.0004857,4.29969029998756
+29,approuver,"Le déplacement professionnel est déclaré et la première classe coûte moins cher que la seconde, preuve jointe ; aucun doublon n’a été trouvé. La dépense est approuvée.",3.1 ; 6.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",5,0.0004068,4.525601499990444
+30,approuver,"Déplacement professionnel déclaré, justificatif fourni et aucun doublon trouvé. La nuitée de 125 € respecte le plafond de 130 € ; le minibar de 9 € est exclu.",3.1 ; 5.1 ; 4.3 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",6,0.0004395,55.05828779999865
+31,approuver,"Déplacement déclaré et facture fournie ; le repas revient à 46 € par personne pour six couverts, sous le plafond de 50 €. Aucun doublon trouvé et le montant reste sous le seuil de validation de 500 €.",3.1 ; 4.1 ; 4.3 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.",8,0.0006461,58.23640479998721
+32,approuver,"Le déplacement professionnel est déclaré et le justificatif permet le remboursement du salarié, mais la facture à son nom ne permet pas de récupérer la TVA. Aucun doublon n’a été trouvé. (Articles 3.1, 4.3 et 7.2)",3.1 ; 4.3 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",5,0.0005154,47.59900390000257
+33,refuser,"Le plafond hôtelier en province est de 130 € petit déjeuner compris, alors que la dépense s’élève à 172 € ; conformément aux précisions applicables, la dépense entière est refusée. Aucun doublon n’a été trouvé.",5.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Aucun doublon trouvé.",6,0.00038590000000000006,53.91806789999828
+34,demander une précision,Le repas professionnel déclaré respecte le plafond parisien de 60 € par personne (57 € pour 3 couverts) et aucun doublon n’a été trouvé. Il manque le nom et l’entreprise du second invité : merci de préciser ces informations.,3.1 ; 4.1 ; 4.2 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+60
+Aucun doublon trouvé.",8,0.0005280999999999999,7.415441999997711
+35,escalader,"Le déplacement est déclaré, les justificatifs sont fournis, le repas de 36 € respecte le plafond parisien et aucun doublon n’a été trouvé. Le total de 526 € dépasse le seuil de validation humaine : dossier à escalader.",3.1 ; 4.1 ; 4.3 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+60
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.",9,0.001005,13.275289999990491
+36,escalader,Le total de 516 € dépasse le seuil de 500 € et nécessite une validation humaine. Aucun doublon n’a été trouvé ; l’hôtel et le repas respectent leurs plafonds.,3.1 ; 4.1 ; 5.1 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+Aucun doublon trouvé.",12,0.0006965999999999999,7.136525000008987
+37,demander une précision,"Aucun déplacement ou rendez-vous professionnel n’est déclaré ; merci de préciser le contexte professionnel. Le repas respecte le plafond de 50 €, le ticket est fourni et aucun doublon n’a été trouvé.",3.1 ; 4.1 ; 4.3 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.",7,0.0004495,3.992478999993182
+38,approuver,"La dépense est liée au déplacement professionnel déclaré, justifiée par une facture et aucun doublon n’a été trouvé. Son montant est inférieur au seuil d’escalade de 500 € et au seuil fournisseur de 200 €.",3.1 ; 4.3 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",5,0.0005053999999999999,5.864315599988913
+39,demander une précision,"Le justificatif comporte une correction manuscrite, ce qui exige une précision. Il faut aussi confirmer l’absence de transports en commun pour justifier le taxi ; aucun doublon n’a été trouvé.",3.1 ; 4.3 ; 6.1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",6,0.0004478,5.604347400003462
+40,escalader,"Le déplacement professionnel est déclaré, le justificatif est fourni et aucun doublon n’a été trouvé. Le fournisseur est nouveau et la dépense de 385 € dépasse 200 €, donc le dossier doit être escaladé.",3.1 ; 4.3 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.",5,0.0004246,48.25309969999944

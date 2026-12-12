@@ -1,0 +1,25 @@
+{
+  "facture": 28,
+  "vendeur": "Quincaillerie Morand",
+  "ville": "Nantes",
+  "siren_vendeur": "300111177",
+  "numero_tva": "FR10300111177",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "QM-1376",
+  "date": "2026-12-10",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-428",
+  "lignes": [
+    {
+      "designation": "Colle à bois D3, bidon de 5 kg",
+      "quantite": 10,
+      "prix_unitaire": 28
+    }
+  ],
+  "total_ht": 280,
+  "tva": 56.0,
+  "total_ttc": 336.0,
+  "iban": "FR76 0000 0000 0300 0000 0000 037",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

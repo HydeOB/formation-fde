@@ -1,0 +1,30 @@
+{
+  "facture": 25,
+  "vendeur": "Imprimerie du Canal",
+  "ville": "Pantin",
+  "siren_vendeur": "300280066",
+  "numero_tva": "FR72300280066",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "IC-1355",
+  "date": "2026-12-07",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-425",
+  "lignes": [
+    {
+      "designation": "Affiches salon, 60x80",
+      "quantite": 80,
+      "prix_unitaire": 3.4
+    },
+    {
+      "designation": "Frais de livraison",
+      "quantite": 1,
+      "prix_unitaire": 18
+    }
+  ],
+  "total_ht": 290.0,
+  "tva": 58.0,
+  "total_ttc": 348.0,
+  "iban": "FR76 0000 0000 0800 0000 0000 086",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

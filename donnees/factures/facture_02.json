@@ -1,0 +1,25 @@
+{
+  "facture": 2,
+  "vendeur": "Tissus Marceau",
+  "ville": "Roubaix",
+  "siren_vendeur": "300081532",
+  "numero_tva": "FR24300081532",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "TM-1194",
+  "date": "2026-11-07",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-402",
+  "lignes": [
+    {
+      "designation": "Tissu Lin naturel, au mètre",
+      "quantite": 60,
+      "prix_unitaire": 14
+    }
+  ],
+  "total_ht": 840,
+  "tva": 168.0,
+  "total_ttc": 1008.0,
+  "iban": "FR76 0000 0000 0200 0000 0000 022",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

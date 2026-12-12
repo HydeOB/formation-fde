@@ -1,0 +1,27 @@
+{
+  "dossier": 55,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Nice",
+    "debut": "2027-01-15",
+    "fin": "2027-01-16",
+    "motif": "Salon et rendez-vous clients"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-15",
+      "categorie": "hôtel",
+      "commercant": "Hôtel des Palmiers",
+      "montant": 168.0,
+      "detail": "1 nuit",
+      "justificatif": "dossier_55_piece_1 (facture)",
+      "numero_tva": "FR47300125998"
+    }
+  ],
+  "total": 168.0,
+  "commentaire": "Les autres hôtels étaient complets"
+}

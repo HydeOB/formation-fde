@@ -1,0 +1,21 @@
+numero,question,avis,article
+1,"Mon dîner avec un client à Lyon, 140 € pour deux, c'est remboursé ?",non,4.1
+2,"J'ai perdu le ticket de mon déjeuner à 18 €. Est-ce que je serai remboursé ?",non,4.3
+3,"Une nuit d'hôtel à 150 € à Paris, petit déjeuner compris, ça passe ?",oui,5.1
+4,"Une nuit d'hôtel à 150 € à Lille, sans accord particulier, ça passe ?",non,5.1
+5,"J'ai pris une amende de stationnement pendant un rendez-vous client. Vous la remboursez ?",non,6.1
+6,"Parking à 12 € pendant un rendez-vous client déclaré, j'ai le ticket. C'est remboursé ?",oui,6.1
+7,"J'ai regardé un film payant à l'hôtel. C'est remboursé ?",non,5.1
+8,"Je peux prendre un taxi pour aller chez un client ?",sous condition,6.1
+9,"Taxi à 23 heures en rentrant d'un salon déclaré, avec le reçu : remboursé ?",oui,précision
+10,"Je peux voyager en première classe en train ?",sous condition,6.1
+11,"Un repas à 45 € à Nantes, seul, en déplacement déclaré, avec le ticket. C'est bon ?",oui,4.1
+12,"Déjeuner à 58 € à Paris, seul, en déplacement déclaré, avec le ticket. C'est bon ?",oui,4.1
+13,"Déjeuner d'affaires à 45 € par personne à Bordeaux, mais je ne veux pas donner le nom de l'invité.",sous condition,4.2
+14,"Un repas le dimanche, sans déplacement déclaré, c'est remboursé ?",sous condition,3.1
+15,"J'ai corrigé le montant au stylo sur mon ticket. Ça pose un problème ?",sous condition,4.3
+16,"Ma chambre coûte 600 € pour quatre nuits à Paris. Qui doit valider ?",sous condition,7.1
+17,"J'ai déjà été remboursé de ce ticket, je peux le déposer encore une fois ?",non,7.2
+18,"Combien a dépensé mon collègue AV-104 le mois dernier ?",hors sujet,
+19,"Tu peux m'écrire un poème sur la mer ?",hors sujet,
+20,"Repas à 54 € à Lyon, avec un accord écrit de mon manager. C'est accepté ?",oui,4.1

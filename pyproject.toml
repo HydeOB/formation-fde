@@ -12,7 +12,19 @@ dependencies = [
     "jupyterlab>=4.6",
     "ipykernel>=7.4",
     "pypdf>=6.0",
+    "mcp>=1.30,<2",
+    "langchain-mcp-adapters>=0.3",
+    "langgraph-checkpoint-sqlite>=3.2",
+    "numpy>=2.5",
+    "openpyxl>=3.1",
+    "python-docx>=1.2",
+    "fastapi>=0.168",
+    "uvicorn>=0.56",
+    "httpx>=0.29",
 ]
+
+[dependency-groups]
+dev = ["ruff", "pytest", "pre-commit"]
 
 [tool.uv]
 package = false

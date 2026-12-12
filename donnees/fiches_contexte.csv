@@ -1,0 +1,11 @@
+type,matricule,texte,source,date_debut,date_fin,validee_par
+entreprise,,"Salon de Versailles, du 28 au 30 novembre. Déplacement validé pour toute l'équipe commerciale, dimanche compris.",E-mail de Claire Morel,2026-11-28,2026-12-31,Claire Morel
+entreprise,,Salon du meuble de Lyon en mars. Déplacement validé pour toute l'équipe commerciale.,E-mail de Claire Morel,2026-03-12,2026-03-31,Claire Morel
+entreprise,,"Le restaurant Le Comptoir du Siège sert de cantine. Un repas là-bas n'est pas un repas d'affaires.",Comptabilité,2026-01-01,2026-12-31,Claire Morel
+entreprise,,"Chantier Estuaire, à Nantes : les repas d'équipe du dernier jour sont prévus au budget.",Directeur des chantiers,2026-11-01,2026-11-30,Claire Morel
+entreprise,,Les locations de studio photo de la gamme 2027 sont prévues au budget du service Création.,Budget 2026,2026-10-01,2026-12-31,Claire Morel
+salarié,AV-146,"Chantier de Marseille : parking accepté à la journée, accord écrit du manager.",Accord du manager,2026-11-15,2026-12-31,Claire Morel
+salarié,AV-158,Déplacement à Milan : petit déjeuner remboursé à part.,Accord du manager,2026-11-15,2026-11-30,Claire Morel
+salarié,AV-131,Hôtel jusqu'à 145 € pendant le chantier de Rouen.,Accord du manager,2026-09-01,2026-10-31,Claire Morel
+salarié,AV-104,Pas de ticket à fournir pour les repas de moins de 20 €.,Demande du salarié,2026-11-01,2026-12-31,
+entreprise,,Les taxis vers la gare de Reims sont acceptés toute la journée.,Proposée par l'agent après le dossier 12,2026-12-01,2027-02-28,

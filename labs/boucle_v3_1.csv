@@ -1,0 +1,997 @@
+dossier,obtenue,motif,articles,lus,outils,cout,temps
+1,approuver,"Déplacement professionnel déclaré, trajet en seconde classe et justificatif fourni ; aucun doublon trouvé et fournisseur présent dans la comptabilité. La TVA sur le transport de personnes n’est pas déductible.","3.1 ; 4.3 ; 6.1 ; 7.1 ; 7.2 ; CGI annexe II, article 206-IV-2-5°","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+Rail Voyages, TVA FR95300000011
+Aucun doublon trouvé.",8,0.0005674000000000001,9.101317499997094
+2,approuver,"Déplacement professionnel déclaré, justificatifs présents et aucun doublon ; péage et parking remboursables selon la politique. Les fournisseurs sont introuvables, mais aucun ne dépasse le seuil d’escalade de 200 € ; les tickets ne permettent pas de récupérer la TVA sans facture au nom de l’entreprise.",3.1 ; 6.1 ; 4.3 ; 7.1 ; 7.2,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+Fournisseur introuvable.
+Fournisseur introuvable.
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.",11,0.0009197000000000001,13.14279159999569
+3,approuver,"Le train en seconde classe et le repas justifié sont remboursables selon la politique; aucun doublon n’a été trouvé. Pour la comptabilité, la TVA du billet de train n’est pas déductible et le repas dépasse de 0,10 € le seuil URSSAF d’exonération de cotisations; la TVA du repas n’est pas récupérable sans facture au nom de l’entreprise.",3.1 ; 4.1 ; 4.3 ; 6.1 ; 7.2 ; URSSAF repas 1 ; CGI annexe II article 206-IV-2-5°,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+Rail Voyages, TVA FR95300000011
+Fournisseur introuvable.",13,0.0008855,13.558998199994676
+4,approuver,"Dépenses liées au déplacement déclaré, avec factures et fournisseurs vérifiés, sans doublon ; l’hôtel (118 €) respecte le plafond provincial et le train est en seconde classe. La TVA n’est pas déductible pour ces frais de personnel.","3.1 ; 4.3 ; 5.1 ; 6.1 ; 7.1 ; 7.2 ; CGI annexe II, article 206-IV-2-2° ; CGI annexe II, article 206-IV-2-5°","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI annexe II article 242 nonies A : mentions de la facture
+La facture porte une date, un numéro unique, l'identité du vendeur et du client, le détail des prestations, le prix hors taxe, le taux et le montant de la TVA. Le numéro de TVA du vendeur est obligatoire au-dessus de 150 € hors taxe.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+Hôtel des Quais, TVA FR18300007422
+Rail Voyages, TVA FR95300000011
+Aucun doublon trouvé.
+Aucun doublon trouvé.",12,0.0007591000000000001,10.133145699990564
+5,approuver,"Repas professionnel déclaré avec invitée et entreprise identifiées ; 48 € par personne, sous le plafond parisien. Aucun doublon et fournisseur présent dans la base.",3.1 ; 4.1 ; 4.2 ; 4.3 ; 7.2 ; URSSAF repas 4,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+60
+Aucun doublon trouvé.
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+Le Comptoir Vert, TVA FR38300014833",10,0.0006471,8.073422399989795
+6,refuser,"L’amende de stationnement n’est pas remboursable selon l’article 6.1, même si le déplacement professionnel est déclaré. Aucun doublon n’a été trouvé.",3.1 ; 6.1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Fournisseur introuvable.
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.",7,0.0006368000000000001,9.35927200000151
+7,approuver,Déplacement professionnel déclaré ; les trois dépenses respectent les règles applicables et aucun doublon n’a été trouvé. Le montant total est inférieur au seuil de validation ; la TVA de l’hôtel et du billet de train n’est pas déductible.,"3.1 ; 4.1 ; 4.3 ; 5.1 ; 6.1 ; 7.1 ; 7.2 ; URSSAF repas 1 : repas au restaurant en déplacement ; CGI annexe II, article 206-IV-2-2° : logement du personnel ; CGI annexe II, article 206-IV-2-5° : transport de personnes","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI annexe II article 242 nonies A : mentions de la facture
+La facture porte une date, un numéro unique, l'identité du vendeur et du client, le détail des prestations, le prix hors taxe, le taux et le montant de la TVA. Le numéro de TVA du vendeur est obligatoire au-dessus de 150 € hors taxe.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+Rail Voyages, TVA FR95300000011
+Hôtel Bellecombe, TVA FR58300022244
+Fournisseur introuvable.",18,0.001147,14.245021299997461
+8,refuser,"Dépense refusée : aucun justificatif n’est fourni, malgré le déplacement déclaré et un montant inférieur au plafond repas de Tours. Aucun doublon n’a été trouvé ; le fournisseur est introuvable, mais le montant ne déclenche pas le seuil d’escalade prévu.",3.1 ; 4.1 ; 4.3 ; 7.1 ; 7.2 ; URSSAF preuve 1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+URSSAF preuve 1 : remboursement sur justificatif
+Quand l'employeur rembourse une dépense réelle, il doit pouvoir montrer les justificatifs en cas de contrôle. Sans justificatif, la somme peut être traitée comme un salaire et soumise à cotisations.
+
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+Fournisseur introuvable.",9,0.0007165,11.761286099994322
+9,approuver,"Le déplacement professionnel est déclaré et le ticket fourni suffit au remboursement ; aucun doublon n’a été trouvé. Le fournisseur est introuvable, mais le montant ne dépasse pas le seuil de 200 € entraînant une escalade.","3.1 ; 4.3 ; 6.1 ; 7.1 ; 7.2 ; CGI annexe II, article 206-IV-2-5°","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+Fournisseur introuvable.
+CC-400",9,0.0006106,8.69516059999296
+10,approuver,"Le déplacement est déclaré; l’hôtel (109 €) et le repas (27 €) respectent les plafonds de la politique, les justificatifs sont présents et aucun doublon n’a été trouvé. Pour la comptabilité, la TVA de l’hôtel du salarié n’est pas déductible et le repas dépasse le seuil URSSAF d’exonération sociale de 21,40 €.",3.1 ; 4.1 ; 4.3 ; 5.1 ; 7.2 ; CGI annexe II article 206-IV-2-2° ; URSSAF repas 1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+Hôtel du Dôme, TVA FR78300029655
+Fournisseur introuvable.
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+2026-10-21 : L'Estaminet, 66.0 €
+2026-11-16 : Café des Halles, 31.5 €",14,0.0009487,14.150383400003193
+11,refuser,"Dépense personnelle (cadeau d’anniversaire), sans lien établi avec le déplacement professionnel déclaré : refus selon l’article 3.1. Aucun doublon trouvé ; le fournisseur est introuvable, mais le seuil de l’article 7.2 n’est pas atteint.",3.1 ; CGI article 271 (condition de déduction non remplie),"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Fournisseur introuvable.
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+CC-200",7,0.0007589,47.61147499999788
+12,refuser,"Refusée : le ticket T-20931 de 31,50 € a déjà été remboursé. Le fournisseur est introuvable, mais le seuil d’escalade applicable aux fournisseurs inconnus (plus de 200 €) n’est pas atteint.",3.1 ; 4.1 ; 4.3 ; 7.2 ; URSSAF repas 1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Déjà remboursé : ticket T-20931, 31.5 €, 2026-11-16.
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+Fournisseur introuvable.",10,0.0006297000000000001,55.8539843000035
+13,approuver,"Le déplacement est déclaré et les tickets justifient les dépenses : le repas de 16,80 € reste sous le plafond de 50 € et le péage est remboursable sur justificatif. Aucun doublon n’a été trouvé ; les fournisseurs sont introuvables mais les montants sont inférieurs au seuil de 200 €, et les tickets ne permettent pas de récupérer la TVA sur le fondement du CGI, article 271.",3.1 ; 4.1 ; 4.3 ; 6.1 ; 7.1 ; 7.2 ; URSSAF repas 1 ; CGI article 271,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+Fournisseur introuvable.
+Fournisseur introuvable.
+2026-10-14 : La Cantine du Mail, 15.9 €
+CC-300
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.",16,0.0015398,66.73898660000123
+14,demander une précision,"Le déplacement professionnel est déclaré, le repas revient à 54 € par personne, sous le plafond parisien de 60 €, et aucun doublon n’a été trouvé ; le fournisseur figure dans la comptabilité. Pour ce repas d’affaires, veuillez préciser le nom et l’entreprise de la personne invitée ; le texte URSSAF rappelle aussi que la qualité des personnes invitées doit être conservée.",3.1 ; 4.1 ; 4.2 ; 7.2 ; URSSAF repas 4,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+60
+Aucun doublon trouvé.
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+
+URSSAF preuve 1 : remboursement sur justificatif
+Quand l'employeur rembourse une dépense réelle, il doit pouvoir montrer les justificatifs en cas de contrôle. Sans justificatif, la somme peut être traitée comme un salaire et soumise à cotisations.
+
+URSSAF repas 2 : repas sur le lieu de travail
+Quand l'organisation ou les horaires obligent le salarié à manger sur place, l'indemnité est sans cotisations jusqu'à 7,50 € par repas en 2026.
+Maison Colbert, TVA FR04300037067",10,0.0007166,44.65400650000083
+15,approuver,Le déplacement est déclaré et le parking est remboursable sur justificatif ; le ticket est fourni et aucun doublon n’a été trouvé. Le montant est sous le seuil d’escalade ; la TVA n’est déductible qu’avec une facture conforme.,3.1 ; 4.3 ; 6.1 ; 7.1 ; 7.2 ; CGI article 271,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+Fournisseur introuvable.",8,0.0006374,10.691433300002245
+16,escalader,"À escalader : le total de 576 € dépasse le seuil de 500 € et les deux fournisseurs, chacun au-dessus de 200 €, sont introuvables dans la comptabilité. Aucun doublon n’a été trouvé ; les justificatifs sont des factures et l’hôtel revient à 129 € par nuit.","3.1 ; 4.3 ; 5.1 ; 6.1 ; 7.1 ; 7.2 ; CGI annexe II, article 206-IV-2-5° ; CGI annexe II, article 206-IV-2-2°","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+Fournisseur introuvable.
+Fournisseur introuvable.
+Aucun doublon trouvé.
+Aucun doublon trouvé.",12,0.0008609,11.758384400003706
+17,approuver,"Repas d’affaires lors d’un déplacement déclaré, avec l’invité et son entreprise identifiés. Le montant revient à 37 € par personne, sous le plafond de 50 € ; aucun doublon n’a été trouvé et le fournisseur est référencé.",3.1 ; 4.1 ; 4.2 ; 4.3 ; 7.2 ; URSSAF repas 4,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+
+URSSAF repas 2 : repas sur le lieu de travail
+Quand l'organisation ou les horaires obligent le salarié à manger sur place, l'indemnité est sans cotisations jusqu'à 7,50 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+L'Estaminet, TVA FR61300059299
+CC-100",11,0.0006518000000000001,45.58818140000221
+18,approuver,"Déplacement professionnel déclaré, billet en seconde classe avec justificatif ; aucun doublon trouvé et fournisseur présent en comptabilité. Dépense approuvée pour remboursement ; la TVA sur le transport de personnes n’est pas déductible.","3.1 ; 4.3 ; 6.1 ; 7.1 ; 7.2 ; CGI annexe II, article 206-IV-2-5°","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Aucun doublon trouvé.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI annexe II article 242 nonies A : mentions de la facture
+La facture porte une date, un numéro unique, l'identité du vendeur et du client, le détail des prestations, le prix hors taxe, le taux et le montant de la TVA. Le numéro de TVA du vendeur est obligatoire au-dessus de 150 € hors taxe.
+Rail Voyages, TVA FR95300000011
+CC-200",9,0.0006037999999999999,45.0447797000088
+19,refuser,"Le déplacement est déclaré et un ticket est fourni, mais 71 € dépasse le plafond de 50 € par personne en province, y compris la marge maximale de 10 % faute de justification écrite du manager ; la dépense entière est donc refusée. Pour la comptabilité, le texte URSSAF repas 1 indique les conditions applicables au repas au restaurant en déplacement.",3.1 ; 4.1 ; 4.3 ; URSSAF repas 1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+Fournisseur introuvable.",10,0.0006807,45.39723519999825
+20,approuver,"Déplacement déclaré; l’hôtel et le repas respectent les plafonds et les justificatifs sont présents. Aucun doublon n’a été trouvé; le fournisseur de l’hôtel est vérifié et le ticket de 23,50 € ne déclenche pas d’escalade fournisseur.",3.1 ; 4.1 ; 4.3 ; 5.1 ; 7.2 ; CGI annexe II article 206-IV-2-2° ; URSSAF repas 1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+Hôtel Garonne, TVA FR81300066710
+Fournisseur introuvable.",14,0.0013619,49.12996489999932
+21,approuver,"Repas d’affaires déclaré avec l’invitée et son entreprise identifiées ; 52 € par personne, soit un dépassement de 4 % justifié par écrit par le manager. Aucun doublon trouvé et fournisseur présent dans la comptabilité.",3.1 ; 4.1 ; 4.2 ; 4.3 ; 7.2 ; URSSAF repas 4,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+
+URSSAF repas 2 : repas sur le lieu de travail
+Quand l'organisation ou les horaires obligent le salarié à manger sur place, l'indemnité est sans cotisations jusqu'à 7,50 € par repas en 2026.
+
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+Le Bouchon des Arts, TVA FR04300074121
+CC-100
+2026-10-21 : L'Estaminet, 66.0 €
+2026-11-16 : Café des Halles, 31.5 €",12,0.0007078,13.8724813000008
+22,approuver,"La dépense correspond au déplacement professionnel déclaré, le justificatif est fourni, le fournisseur figure dans la comptabilité et aucun doublon n’a été trouvé. La facture permet la récupération de TVA sous réserve qu’elle soit conforme et établie au nom de l’entreprise.",3.1 ; 4.3 ; 7.1 ; 7.2 ; CGI article 271,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Tissus Marceau, TVA FR24300081532
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.",7,0.0007822,13.17955040000379
+23,escalader,"Le déplacement professionnel est déclaré et les deux factures couvrent quatre nuits à 140 € chacune, sous le plafond parisien de 160 € par nuit ; aucun doublon n’a été trouvé et le fournisseur est présent dans la comptabilité. Les 560 € cumulés dépassent le seuil de 500 € et doivent être validés par un humain ; la TVA sur le logement du salarié n’est pas déductible.",3.1 ; 4.3 ; 5.1 ; 7.1 ; 7.2 ; CGI annexe II article 206-IV-2-2°,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI annexe II article 242 nonies A : mentions de la facture
+La facture porte une date, un numéro unique, l'identité du vendeur et du client, le détail des prestations, le prix hors taxe, le taux et le montant de la TVA. Le numéro de TVA du vendeur est obligatoire au-dessus de 150 € hors taxe.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+Hôtel Marbeuf, TVA FR44300088943
+Hôtel Marbeuf, TVA FR44300088943",10,0.0007830999999999999,10.565050199991674
+24,demander une précision,"Le déplacement est déclaré, le montant de 19 € respecte le plafond de 50 € et aucun doublon n’a été trouvé. Le justificatif est illisible : merci de fournir une copie lisible pour statuer sur le remboursement et établir le traitement comptable.",3.1 ; 4.1 ; 4.3 ; 7.2 ; URSSAF preuve 1 ; URSSAF repas 1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+URSSAF preuve 1 : remboursement sur justificatif
+Quand l'employeur rembourse une dépense réelle, il doit pouvoir montrer les justificatifs en cas de contrôle. Sans justificatif, la somme peut être traitée comme un salaire et soumise à cotisations.
+
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 2 : repas sur le lieu de travail
+Quand l'organisation ou les horaires obligent le salarié à manger sur place, l'indemnité est sans cotisations jusqu'à 7,50 € par repas en 2026.
+Fournisseur introuvable.",9,0.000656,52.80523169999651
+25,approuver,"Déplacement professionnel déclaré, facture présente et fournisseur vérifié ; aucun doublon trouvé. La nuit avec petit déjeuner est sous le plafond de 130 € en province ; la TVA sur l’hôtel payé pour une salariée n’est pas déductible.",3.1 ; 5.1 ; 4.3 ; 7.1 ; 7.2 ; CGI annexe II article 206-IV-2-2°,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+Hôtel Bellecombe, TVA FR58300022244
+2026-10-21 : L'Estaminet, 66.0 €
+2026-11-16 : Café des Halles, 31.5 €
+CC-100",10,0.0005796,51.61799400000018
+26,refuser,"Le cinéma après la réunion constitue une dépense personnelle, non remboursable. Aucun doublon n’a été trouvé ; le fournisseur est introuvable, mais le montant ne dépasse pas le seuil de 200 €.",3.1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Fournisseur introuvable.
+CC-200",7,0.0005676,44.18715320000774
+27,approuver,"Déplacement professionnel déclaré, ticket fourni et aucun doublon détecté ; le taxi pris après 22 h est accepté. La TVA n’est pas déductible pour ce transport de personnes.",3.1 ; 4.3 ; 6.1 ; 7.2 ; CGI annexe II article 206-IV-2-5°,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+Aucun doublon trouvé.
+Fournisseur introuvable.
+CC-300",9,0.0005702999999999999,52.31306980000227
+28,approuver,"Repas d’affaires déclaré avec l’invité et son entreprise identifiés ; les 88 € pour deux couverts respectent le plafond de 50 € par personne. Facture et fournisseur vérifiés, aucun doublon trouvé.",3.1 ; 4.1 ; 4.2 ; 4.3 ; 7.1 ; 7.2 ; URSSAF repas 4,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+
+URSSAF repas 2 : repas sur le lieu de travail
+Quand l'organisation ou les horaires obligent le salarié à manger sur place, l'indemnité est sans cotisations jusqu'à 7,50 € par repas en 2026.
+
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+Les Ducs, TVA FR64300096354",10,0.000616,8.434487799997441
+29,approuver,Déplacement professionnel déclaré ; la 1re classe est moins chère que la seconde et la capture d’écran en apporte la preuve. Aucun doublon n’a été trouvé et le fournisseur figure dans la comptabilité.,3.1 ; 6.1 ; 7.2 ; CGI annexe II article 206-IV-2-5°,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+Rail Voyages, TVA FR95300000011
+CC-400
+Aucune note.",9,0.0004962,6.892387299987604
+30,approuver,"Déplacement déclaré et justificatif fourni ; aucun doublon, fournisseur présent en comptabilité. La nuit à 125 € respecte le plafond de 130 € en province ; le minibar de 9 € est exclu. La TVA sur l’hôtel payé pour une salariée n’est pas déductible.",3.1 ; 5.1 ; 4.3 ; 7.2 ; CGI annexe II article 206-IV-2-2°,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+Aucun doublon trouvé.
+Hôtel des Quais, TVA FR18300007422
+CC-100",9,0.0006056,13.570501199996215
+31,approuver,"Le déplacement est déclaré, la facture de 276 € pour 6 couverts revient à 46 € par personne, sous le plafond de 50 €, et aucun doublon n’a été trouvé ; le fournisseur est référencé. Pour la comptabilité, l’application de l’URSSAF repas 1 suppose que le salarié ne pouvait pas regagner son domicile ou son lieu de travail pour déjeuner.",3.1 ; 4.1 ; 4.3 ; 7.2 ; URSSAF repas 1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+La Cantine du Port, TVA FR84300103765
+CC-300",11,0.0008871,12.612697500007926
+32,approuver,"Dépense liée au déplacement déclaré, avec justificatif, sans doublon ; le fournisseur est référencé et le montant est sous le seuil d’escalade. La dépense peut être remboursée, mais la TVA n’est pas déductible car la facture n’est pas au nom de l’entreprise.",3.1 ; 4.3 ; 7.2 ; CGI article 271,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Quincaillerie Morand, TVA FR10300111177
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+CC-300",8,0.0007345,11.638456899992889
+33,refuser,"Le plafond hôtelier en province est de 130 € petit déjeuner compris ; les 172 € dépassent ce plafond et, sans accord prévu, la dépense entière est refusée. Aucun doublon n’a été trouvé et le fournisseur est référencé ; la TVA d’un hôtel payé pour un salarié n’est pas déductible.","3.1 ; 5.1 ; 4.3 ; 7.1 ; 7.2 ; CGI annexe II, article 206-IV-2-2°","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI annexe II article 242 nonies A : mentions de la facture
+La facture porte une date, un numéro unique, l'identité du vendeur et du client, le détail des prestations, le prix hors taxe, le taux et le montant de la TVA. Le numéro de TVA du vendeur est obligatoire au-dessus de 150 € hors taxe.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+Hôtel Bellecombe, TVA FR58300022244",8,0.0005863000000000001,9.62569820000499
+34,demander une précision,Le montant de 171 € respecte le plafond de 180 € pour trois couverts et aucun doublon n’est trouvé. Il manque le nom et l’entreprise du second invité : merci de préciser ces informations.,3.1 ; 4.1 ; 4.2 ; 4.3 ; 7.2 ; URSSAF repas 4,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+60
+Aucun doublon trouvé.
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+
+URSSAF repas 2 : repas sur le lieu de travail
+Quand l'organisation ou les horaires obligent le salarié à manger sur place, l'indemnité est sans cotisations jusqu'à 7,50 € par repas en 2026.
+
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+Le Comptoir Vert, TVA FR38300014833
+CC-200
+Aucune note.",12,0.0006525999999999999,54.170345499995165
+35,escalader,"Le déplacement est déclaré, le repas de 36 € est sous le plafond parisien de 60 €, aucun doublon n’a été trouvé et le fournisseur figure dans la comptabilité. Les deux factures du même fournisseur le même jour totalisent 526 € : validation humaine requise.",3.1 ; 4.1 ; 4.3 ; 7.1 ; 7.2 ; URSSAF repas 3 ; CGI art. 271,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+60
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+Studio Blanc, TVA FR27300118587
+Studio Blanc, TVA FR27300118587
+CC-400",14,0.0010042999999999999,50.88824050000403
+36,escalader,"Le déplacement est déclaré, les justificatifs sont présents, les trois dépenses sont sous les plafonds applicables et aucun doublon n’a été trouvé. Le total de 516 € dépasse le seuil de 500 € et doit être validé par un humain ; pour la comptabilité, la TVA de l’avion et de l’hôtel du salarié n’est pas déductible, et le repas dépasse le plafond d’exonération URSSAF de 21,40 €.","3.1 ; 4.1 ; 4.3 ; 5.1 ; 6.1 ; 7.1 ; 7.2 ; URSSAF repas 1 ; CGI annexe II, article 206-IV-2-2° ; CGI annexe II, article 206-IV-2-5° ; CGI annexe II, article 242 nonies A","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 5.1 : hôtel
+Le plafond d'une nuit d'hôtel est de 130 € en province et de 160 € à Paris, petit déjeuner compris. Le minibar et les films ne sont pas remboursés : ils sont retirés du montant.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+Aucun doublon trouvé.
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 3 : repas hors des locaux, sans restaurant
+Pour un salarié en déplacement ou sur un chantier, qui n'est pas obligé d'aller au restaurant, l'indemnité est sans cotisations jusqu'à 10,40 € par repas en 2026.
+
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+CGI annexe II article 206-IV-2-2° : logement du personnel
+La TVA des nuits d'hôtel payées pour les salariés et les dirigeants n'est pas déductible. Elle peut l'être pour l'hébergement d'un tiers, par exemple un client, si la facture indique son identité et sa qualité.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+
+CGI annexe II article 242 nonies A : mentions de la facture
+La facture porte une date, un numéro unique, l'identité du vendeur et du client, le détail des prestations, le prix hors taxe, le taux et le montant de la TVA. Le numéro de TVA du vendeur est obligatoire au-dessus de 150 € hors taxe.
+CGI annexe II article 242 nonies A : mentions de la facture
+La facture porte une date, un numéro unique, l'identité du vendeur et du client, le détail des prestations, le prix hors taxe, le taux et le montant de la TVA. Le numéro de TVA du vendeur est obligatoire au-dessus de 150 € hors taxe.
+
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+Compagnie Azur, TVA FR21300044477
+Hôtel des Palmiers, TVA FR47300125998
+Fournisseur introuvable.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.",18,0.0019115,105.20962330000475
+37,demander une précision,"Le repas de 43 € est sous le plafond de 50 € et un ticket est fourni, mais aucun déplacement ou rendez-vous professionnel n’est déclaré : merci d’en préciser le motif. Le texte URSSAF repas 1 concerne les repas au restaurant en déplacement, condition qui n’est pas vérifiable ici.",3.1 ; 4.1 ; 4.3 ; URSSAF repas 1,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.1 : plafond des repas
+Le plafond d'un repas est de 50 € par personne en province, et de 60 € à Paris. Un dépassement de 10 % au plus est accepté si le manager l'a justifié par écrit.
+Article 4.2 : repas d'affaires
+Tout repas d'affaires doit mentionner le nom et l'entreprise de la personne invitée. Sans ces deux informations, le contrôleur demande une précision au salarié. Le plafond est celui de l'article 4.1.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+50
+Aucun doublon trouvé.
+URSSAF repas 4 : repas d'affaires avec un client
+Un repas d'affaires est une dépense de l'entreprise s'il est justifié et sans abus. L'employeur garde la facture et la qualité des personnes invitées. Au-delà d'un repas par semaine ou de cinq repas par mois pour un même salarié, il doit prouver que c'est nécessaire.
+
+URSSAF repas 1 : repas au restaurant en déplacement
+Le salarié en déplacement, qui ne peut pas rentrer chez lui ou à son lieu de travail et qui mange au restaurant, peut recevoir une indemnité sans cotisations sociales jusqu'à 21,40 € par repas en 2026.
+
+URSSAF repas 2 : repas sur le lieu de travail
+Quand l'organisation ou les horaires obligent le salarié à manger sur place, l'indemnité est sans cotisations jusqu'à 7,50 € par repas en 2026.
+Fournisseur introuvable.
+CC-100",11,0.0007968,59.6664987999975
+38,approuver,"Déplacement professionnel déclaré, justificatif fourni et aucun doublon trouvé. Le fournisseur est introuvable, mais le montant est inférieur au seuil de 200 € prévu pour l’escalade ; la facture devra être conforme pour la déduction de TVA.","3.1 ; 4.3 ; 7.2 ; CGI annexe II, article 242 nonies A ; CGI, article 271","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Fournisseur introuvable.
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI annexe II article 242 nonies A : mentions de la facture
+La facture porte une date, un numéro unique, l'identité du vendeur et du client, le détail des prestations, le prix hors taxe, le taux et le montant de la TVA. Le numéro de TVA du vendeur est obligatoire au-dessus de 150 € hors taxe.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.",7,0.0006293,9.971732200006954
+39,demander une précision,"Le justificatif a été corrigé à la main : merci de fournir une preuve lisible du montant initial. Merci également de confirmer l’absence de transports en commun, condition d’acceptation du taxi selon la politique.",3.1 ; 6.1 ; 4.3 ; CGI annexe II article 206-IV-2-5°,"Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 6.1 : transport
+Le train se prend en seconde classe. Les péages et les parkings sont remboursés sur justificatif. Les amendes ne sont jamais remboursées. Le taxi est accepté s'il n'y a pas de transport en commun.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+CGI annexe II article 206-IV-2-5° : transport de personnes
+La TVA des billets de train, d'avion et des taxis, payés pour le personnel, n'est pas déductible. Les opérations accessoires au transport suivent la même règle.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.
+
+CGI article 298-4-1° : carburant
+Pour un véhicule de tourisme, la TVA du gazole et de l'essence est déductible à 80 %. Le carburant doit servir à un déplacement professionnel.
+Fournisseur introuvable.",8,0.0005922000000000001,10.994485100003658
+40,escalader,"Déplacement professionnel déclaré, justificatif fourni et aucun doublon détecté. Le fournisseur est introuvable dans la comptabilité pour une dépense de 385 €, donc le dossier doit être escaladé.","3.1 ; 4.3 ; 7.2 ; CGI annexe II, article 242 nonies A ; CGI, article 271","Article 3.1 : déplacement déclaré
+Une dépense est remboursée seulement si elle correspond à un déplacement ou à un rendez-vous professionnel déclaré. Si rien n'est déclaré, le contrôleur demande une précision. Les dépenses personnelles ne sont jamais remboursées.
+Article 4.3 : justificatifs
+Un ticket lisible suffit pour rembourser le salarié. Pour récupérer la TVA, il faut une facture au nom de l'entreprise. Sans aucun justificatif, la dépense est refusée. Si le justificatif est illisible ou corrigé à la main, ou si le numéro de TVA est invalide, le contrôleur demande une précision.
+Article 7.1 : seuil de validation
+Au-dessus de 500 €, un humain valide toujours : le dossier est escaladé. Plusieurs factures du même fournisseur, le même jour, comptent ensemble.
+Article 7.2 : doublons et fournisseurs
+Un justificatif n'est remboursé qu'une fois. Un fournisseur de plus de 200 € qui ne figure pas dans la base est escaladé.
+Aucun doublon trouvé.
+Fournisseur introuvable.
+CGI annexe II article 242 nonies A : mentions de la facture
+La facture porte une date, un numéro unique, l'identité du vendeur et du client, le détail des prestations, le prix hors taxe, le taux et le montant de la TVA. Le numéro de TVA du vendeur est obligatoire au-dessus de 150 € hors taxe.
+
+CGI article 271 : condition générale
+L'entreprise peut déduire la TVA de ses achats professionnels si elle possède une facture conforme, qui fait apparaître la TVA. Un simple reçu de carte bancaire ne suffit pas.
+
+CGI annexe II article 206-IV-2-6° : véhicules de tourisme
+La TVA sur l'achat ou la location d'un véhicule conçu pour transporter des personnes n'est pas déductible, sauf exceptions.",7,0.0006006,37.12579310000001

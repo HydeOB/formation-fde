@@ -1,0 +1,25 @@
+{
+  "facture": 24,
+  "vendeur": "Mousse Confort",
+  "ville": "Cholet",
+  "siren_vendeur": "300260042",
+  "numero_tva": "FR60300260042",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "MC-1348",
+  "date": "2026-12-06",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-424",
+  "lignes": [
+    {
+      "designation": "Ouate de rembourrage, carton de 10 kg",
+      "quantite": 9,
+      "prix_unitaire": 36
+    }
+  ],
+  "total_ht": 324,
+  "tva": 64.8,
+  "total_ttc": 388.8,
+  "iban": "FR76 0000 0000 0600 0000 0000 063",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

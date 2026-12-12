@@ -1,0 +1,25 @@
+{
+  "facture": 21,
+  "vendeur": "Scierie du Morvan",
+  "ville": "Autun",
+  "siren_vendeur": "300210014",
+  "numero_tva": "FR12300210014",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "SM-1327",
+  "date": "2026-12-03",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-421",
+  "lignes": [
+    {
+      "designation": "Planches de chêne, 27 mm",
+      "quantite": 25,
+      "prix_unitaire": 18.7
+    }
+  ],
+  "total_ht": 467.5,
+  "tva": 93.5,
+  "total_ttc": 561.0,
+  "iban": "FR76 0000 0000 0100 0000 0000 014",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

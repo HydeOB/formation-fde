@@ -1,0 +1,36 @@
+{
+  "dossier": 51,
+  "salarie": {
+    "matricule": "AV-163",
+    "poste": "Acheteur",
+    "service": "Achats"
+  },
+  "deplacement": {
+    "ville": "Paris",
+    "debut": "2027-01-11",
+    "fin": "2027-01-13",
+    "motif": "Semaine des fournisseurs"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-11",
+      "categorie": "hôtel",
+      "commercant": "Hôtel Marbeuf",
+      "montant": 310.0,
+      "detail": "Facture 1 : 2 nuits à 155 €",
+      "justificatif": "dossier_51_piece_1 (facture)",
+      "numero_tva": "FR44300088943"
+    },
+    {
+      "date": "2027-01-11",
+      "categorie": "hôtel",
+      "commercant": "Hôtel Marbeuf",
+      "montant": 310.0,
+      "detail": "Facture 2 : 2 nuits à 155 €",
+      "justificatif": "dossier_51_piece_2 (facture)",
+      "numero_tva": "FR44300088943"
+    }
+  ],
+  "total": 620.0,
+  "commentaire": "Deux factures"
+}

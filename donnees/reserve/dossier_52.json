@@ -1,0 +1,36 @@
+{
+  "dossier": 52,
+  "salarie": {
+    "matricule": "AV-158",
+    "poste": "Designer",
+    "service": "Création"
+  },
+  "deplacement": {
+    "ville": "Milan",
+    "debut": "2027-01-12",
+    "fin": "2027-01-14",
+    "motif": "Visite d'un atelier"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-12",
+      "categorie": "avion",
+      "commercant": "Compagnie Azur",
+      "montant": 296.0,
+      "detail": "Paris - Milan, aller-retour, économique",
+      "justificatif": "dossier_52_piece_1 (facture)",
+      "numero_tva": "FR21300044477"
+    },
+    {
+      "date": "2027-01-12",
+      "categorie": "hôtel",
+      "commercant": "Albergo Porta Nuova",
+      "montant": 250.0,
+      "detail": "2 nuits à 125 €",
+      "justificatif": "dossier_52_piece_2 (facture)",
+      "numero_tva": "FR41300051888"
+    }
+  ],
+  "total": 546.0,
+  "commentaire": ""
+}

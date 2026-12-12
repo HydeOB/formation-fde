@@ -1,0 +1,25 @@
+{
+  "facture": 22,
+  "vendeur": "Outillage Champenois",
+  "ville": "Reims",
+  "siren_vendeur": "300133409",
+  "numero_tva": "FR67300133409",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "OC-1334",
+  "date": "2026-12-04",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-422",
+  "lignes": [
+    {
+      "designation": "Ponceuse orbitale, modèle PO-150",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "total_ht": 378,
+  "tva": 75.6,
+  "total_ttc": 453.6,
+  "iban": "FR76 0000 0000 0900 0000 0000 092",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

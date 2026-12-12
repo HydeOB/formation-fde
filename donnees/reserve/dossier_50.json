@@ -1,0 +1,26 @@
+{
+  "dossier": 50,
+  "salarie": {
+    "matricule": "AV-163",
+    "poste": "Acheteur",
+    "service": "Achats"
+  },
+  "deplacement": {
+    "ville": "Strasbourg",
+    "debut": "2027-01-08",
+    "fin": "2027-01-08",
+    "motif": "Visite d'un fournisseur"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-08",
+      "categorie": "repas",
+      "commercant": "Winstub du Pont",
+      "montant": 27.0,
+      "detail": "1 couvert",
+      "justificatif": "aucun"
+    }
+  ],
+  "total": 27.0,
+  "commentaire": "Ticket perdu"
+}

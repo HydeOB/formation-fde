@@ -1,0 +1,26 @@
+{
+  "dossier": 58,
+  "salarie": {
+    "matricule": "AV-158",
+    "poste": "Designer",
+    "service": "Création"
+  },
+  "deplacement": {
+    "ville": "Paris",
+    "debut": "2027-01-15",
+    "fin": "2027-01-15",
+    "motif": "Retour d'un salon, train arrivé à 23 h 10"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-15",
+      "categorie": "taxi",
+      "commercant": "Taxis de la Gare",
+      "montant": 38.0,
+      "detail": "Course à 23 h 25",
+      "justificatif": "dossier_58_piece_1 (ticket)"
+    }
+  ],
+  "total": 38.0,
+  "commentaire": ""
+}

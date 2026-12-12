@@ -1,0 +1,402 @@
+{
+  "BC-2026-401": {
+    "fournisseur": "Scierie du Morvan",
+    "lignes": [
+      {
+        "designation": "Planches de chêne, 27 mm",
+        "quantite": 40,
+        "prix_unitaire": 18.5
+      }
+    ],
+    "total_ht": 740.0,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-402": {
+    "fournisseur": "Tissus Marceau",
+    "lignes": [
+      {
+        "designation": "Tissu Lin naturel, au mètre",
+        "quantite": 60,
+        "prix_unitaire": 14
+      }
+    ],
+    "total_ht": 840,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-403": {
+    "fournisseur": "Quincaillerie Morand",
+    "lignes": [
+      {
+        "designation": "Vis inox 5x40, boîte de 200",
+        "quantite": 12,
+        "prix_unitaire": 9.9
+      },
+      {
+        "designation": "Charnières laiton, la paire",
+        "quantite": 30,
+        "prix_unitaire": 4.2
+      }
+    ],
+    "total_ht": 244.8,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-404": {
+    "fournisseur": "Vernis et Cie",
+    "lignes": [
+      {
+        "designation": "Vernis mat à l'eau, bidon de 5 L",
+        "quantite": 8,
+        "prix_unitaire": 46
+      }
+    ],
+    "total_ht": 368,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-405": {
+    "fournisseur": "Mousse Confort",
+    "lignes": [
+      {
+        "designation": "Mousse HR 35, plaque 200x80x8",
+        "quantite": 25,
+        "prix_unitaire": 21
+      }
+    ],
+    "total_ht": 525,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-406": {
+    "fournisseur": "Scierie du Morvan",
+    "lignes": [
+      {
+        "designation": "Planches de frêne, 34 mm",
+        "quantite": 30,
+        "prix_unitaire": 22
+      }
+    ],
+    "total_ht": 660,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-407": {
+    "fournisseur": "Transports Lebreuil",
+    "lignes": [
+      {
+        "designation": "Livraison Nantes vers Paris, camion 20 m3",
+        "quantite": 1,
+        "prix_unitaire": 390
+      }
+    ],
+    "total_ht": 390,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-408": {
+    "fournisseur": "Tissus Marceau",
+    "lignes": [
+      {
+        "designation": "Velours vert sapin, au mètre",
+        "quantite": 35,
+        "prix_unitaire": 26
+      }
+    ],
+    "total_ht": 910,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-409": {
+    "fournisseur": "Atelier Brun, Tapissier",
+    "lignes": [
+      {
+        "designation": "Garnissage de 6 fauteuils",
+        "quantite": 6,
+        "prix_unitaire": 75
+      }
+    ],
+    "total_ht": 450,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-410": {
+    "fournisseur": "Imprimerie du Canal",
+    "lignes": [
+      {
+        "designation": "Catalogue gamme 2027, 64 pages",
+        "quantite": 500,
+        "prix_unitaire": 1.9
+      }
+    ],
+    "total_ht": 950.0,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-411": {
+    "fournisseur": "Quincaillerie Morand",
+    "lignes": [
+      {
+        "designation": "Vis inox 5x40, boîte de 200",
+        "quantite": 12,
+        "prix_unitaire": 9.9
+      },
+      {
+        "designation": "Charnières laiton, la paire",
+        "quantite": 30,
+        "prix_unitaire": 4.2
+      }
+    ],
+    "total_ht": 244.8,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-412": {
+    "fournisseur": "Vernis et Cie",
+    "lignes": [
+      {
+        "designation": "Huile dure, bidon de 2,5 L",
+        "quantite": 10,
+        "prix_unitaire": 38
+      }
+    ],
+    "total_ht": 380,
+    "note": "Frais de port de 25 € prévus.",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-413": {
+    "fournisseur": "Scierie du Morvan",
+    "lignes": [
+      {
+        "designation": "Plateau de noyer massif, 180x90",
+        "quantite": 4,
+        "prix_unitaire": 310
+      }
+    ],
+    "total_ht": 1240,
+    "note": "Acompte de 30 % à la commande, solde à la livraison.",
+    "reception": "Pas encore livré."
+  },
+  "BC-2026-414": {
+    "fournisseur": "Mousse Confort",
+    "lignes": [
+      {
+        "designation": "Mousse HR 35, plaque 200x80x8",
+        "quantite": 20,
+        "prix_unitaire": 21
+      }
+    ],
+    "total_ht": 420,
+    "note": "",
+    "reception": "17 plaques acceptées. 3 plaques déchirées, renvoyées."
+  },
+  "BC-2026-415": {
+    "fournisseur": "Outillage Champenois",
+    "lignes": [
+      {
+        "designation": "Lame de scie circulaire 250 mm",
+        "quantite": 6,
+        "prix_unitaire": 54
+      }
+    ],
+    "total_ht": 324,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-416": {
+    "fournisseur": "Imprimerie du Canal",
+    "lignes": [
+      {
+        "designation": "Étiquettes produit, rouleau de 1000",
+        "quantite": 15,
+        "prix_unitaire": 32
+      }
+    ],
+    "total_ht": 480,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-417": {
+    "fournisseur": "Tissus Marceau",
+    "lignes": [
+      {
+        "designation": "Tissu Lin naturel, au mètre",
+        "quantite": 50,
+        "prix_unitaire": 14
+      }
+    ],
+    "total_ht": 700,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-418": {
+    "fournisseur": "Quincaillerie Morand",
+    "lignes": [
+      {
+        "designation": "Pieds métal noir, lot de 4",
+        "quantite": 22,
+        "prix_unitaire": 27.5
+      }
+    ],
+    "total_ht": 605.0,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-419": {
+    "fournisseur": "Transports Lebreuil",
+    "lignes": [
+      {
+        "designation": "Livraison Paris vers Lyon, camion 12 m3",
+        "quantite": 1,
+        "prix_unitaire": 340
+      }
+    ],
+    "total_ht": 340,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-420": {
+    "fournisseur": "Vernis et Cie",
+    "lignes": [
+      {
+        "designation": "Teinte noyer, bidon de 1 L",
+        "quantite": 24,
+        "prix_unitaire": 12.5
+      }
+    ],
+    "total_ht": 300.0,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-421": {
+    "fournisseur": "Scierie du Morvan",
+    "lignes": [
+      {
+        "designation": "Planches de chêne, 27 mm",
+        "quantite": 25,
+        "prix_unitaire": 18.5
+      }
+    ],
+    "total_ht": 462.5,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-422": {
+    "fournisseur": "Outillage Champenois",
+    "lignes": [
+      {
+        "designation": "Ponceuse orbitale, modèle PO-150",
+        "quantite": 2,
+        "prix_unitaire": 189
+      }
+    ],
+    "total_ht": 378,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-423": {
+    "fournisseur": "Bois des Vosges",
+    "lignes": [
+      {
+        "designation": "Panneaux de hêtre, 18 mm",
+        "quantite": 14,
+        "prix_unitaire": 41
+      }
+    ],
+    "total_ht": 574,
+    "note": "Nouveau fournisseur, à créer dans la base.",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-424": {
+    "fournisseur": "Mousse Confort",
+    "lignes": [
+      {
+        "designation": "Ouate de rembourrage, carton de 10 kg",
+        "quantite": 9,
+        "prix_unitaire": 36
+      }
+    ],
+    "total_ht": 324,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-425": {
+    "fournisseur": "Imprimerie du Canal",
+    "lignes": [
+      {
+        "designation": "Affiches salon, 60x80",
+        "quantite": 80,
+        "prix_unitaire": 3.4
+      }
+    ],
+    "total_ht": 272.0,
+    "note": "Livraison offerte au-dessus de 200 €.",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-426": {
+    "fournisseur": "Atelier Brun, Tapissier",
+    "lignes": [
+      {
+        "designation": "Réfection d'une banquette, tissu fourni",
+        "quantite": 1,
+        "prix_unitaire": 420
+      }
+    ],
+    "total_ht": 420,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-427": {
+    "fournisseur": "Tissus Marceau",
+    "lignes": [
+      {
+        "designation": "Bouton recouvert, sachet de 50",
+        "quantite": 18,
+        "prix_unitaire": 11
+      }
+    ],
+    "total_ht": 198,
+    "note": "",
+    "reception": "Reçu complet."
+  },
+  "BC-2026-428": {
+    "fournisseur": "Quincaillerie Morand",
+    "lignes": [
+      {
+        "designation": "Colle à bois D3, bidon de 5 kg",
+        "quantite": 10,
+        "prix_unitaire": 28
+      }
+    ],
+    "total_ht": 280,
+    "note": "",
+    "reception": "10 bidons reçus. Un carton un peu abîmé, contenu intact, tout est accepté."
+  },
+  "BC-2026-429": {
+    "fournisseur": "Transports Lebreuil",
+    "lignes": [
+      {
+        "designation": "Livraison Nantes vers Bordeaux, camion 20 m3",
+        "quantite": 2,
+        "prix_unitaire": 410
+      }
+    ],
+    "total_ht": 820,
+    "note": "Deux trajets prévus.",
+    "reception": "Un seul trajet fait, le second est annulé."
+  },
+  "BC-2026-430": {
+    "fournisseur": "Outillage Champenois",
+    "lignes": [
+      {
+        "designation": "Mèches à bois, coffret",
+        "quantite": 16,
+        "prix_unitaire": 23
+      }
+    ],
+    "total_ht": 368,
+    "note": "",
+    "reception": "Reçu complet."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "facture": 27,
+  "vendeur": "Tissus Marceau",
+  "ville": "Roubaix",
+  "siren_vendeur": "300081532",
+  "numero_tva": "",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "TM-1369",
+  "date": "2026-12-09",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-427",
+  "lignes": [
+    {
+      "designation": "Bouton recouvert, sachet de 50",
+      "quantite": 18,
+      "prix_unitaire": 11
+    }
+  ],
+  "total_ht": 198,
+  "tva": 39.6,
+  "total_ttc": 237.6,
+  "iban": "FR76 0000 0000 0200 0000 0000 022",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

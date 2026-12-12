@@ -1,0 +1,25 @@
+{
+  "facture": 29,
+  "vendeur": "Transports Lebreuil",
+  "ville": "Orléans",
+  "siren_vendeur": "300250037",
+  "numero_tva": "FR51300250037",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "TL-1383",
+  "date": "2026-12-11",
+  "nature_operation": "services",
+  "bon_de_commande": "BC-2026-429",
+  "lignes": [
+    {
+      "designation": "Livraison Nantes vers Bordeaux, camion 20 m3",
+      "quantite": 2,
+      "prix_unitaire": 410
+    }
+  ],
+  "total_ht": 820,
+  "tva": 164.0,
+  "total_ttc": 984.0,
+  "iban": "FR76 0000 0000 0500 0000 0000 058",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

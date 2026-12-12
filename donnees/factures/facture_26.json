@@ -1,0 +1,25 @@
+{
+  "facture": 26,
+  "vendeur": "Atelier Brun, Tapissier",
+  "ville": "Angers",
+  "siren_vendeur": "300270058",
+  "numero_tva": "",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "AB-1362",
+  "date": "2026-12-08",
+  "nature_operation": "services",
+  "bon_de_commande": "BC-2026-426",
+  "lignes": [
+    {
+      "designation": "Réfection d'une banquette, tissu fourni",
+      "quantite": 1,
+      "prix_unitaire": 420
+    }
+  ],
+  "total_ht": 420,
+  "tva": 0,
+  "total_ttc": 420,
+  "iban": "FR76 0000 0000 0700 0000 0000 079",
+  "note_bas_de_page": "Article 293 B du CGI : TVA non applicable."
+}

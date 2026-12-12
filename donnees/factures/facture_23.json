@@ -1,0 +1,25 @@
+{
+  "facture": 23,
+  "vendeur": "Bois des Vosges",
+  "ville": "Épinal",
+  "siren_vendeur": "300290077",
+  "numero_tva": "FR19300290077",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "BV-1341",
+  "date": "2026-12-05",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-423",
+  "lignes": [
+    {
+      "designation": "Panneaux de hêtre, 18 mm",
+      "quantite": 14,
+      "prix_unitaire": 41
+    }
+  ],
+  "total_ht": 574,
+  "tva": 114.8,
+  "total_ttc": 688.8,
+  "iban": "FR76 0000 0000 1000 0000 0000 103",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

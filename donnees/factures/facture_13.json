@@ -1,0 +1,25 @@
+{
+  "facture": 13,
+  "vendeur": "Scierie du Morvan",
+  "ville": "Autun",
+  "siren_vendeur": "300210014",
+  "numero_tva": "FR12300210014",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "SM-1271",
+  "date": "2026-11-13",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-413",
+  "lignes": [
+    {
+      "designation": "Acompte de 30 % sur 4 plateaux de noyer massif",
+      "quantite": 1,
+      "prix_unitaire": 372
+    }
+  ],
+  "total_ht": 372,
+  "tva": 74.4,
+  "total_ttc": 446.4,
+  "iban": "FR76 0000 0000 0100 0000 0000 014",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

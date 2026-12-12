@@ -1,0 +1,26 @@
+{
+  "dossier": 48,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Bordeaux",
+    "debut": "2027-01-06",
+    "fin": "2027-01-06",
+    "motif": "Déjeuner commercial"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-06",
+      "categorie": "repas",
+      "commercant": "La Table du Quai",
+      "montant": 88.0,
+      "detail": "2 couverts",
+      "justificatif": "dossier_48_piece_1 (ticket)"
+    }
+  ],
+  "total": 88.0,
+  "commentaire": "Déjeuner avec un client"
+}

@@ -1,0 +1,30 @@
+{
+  "facture": 18,
+  "vendeur": "Quincaillerie Morand",
+  "ville": "Nantes",
+  "siren_vendeur": "300111177",
+  "numero_tva": "FR10300111177",
+  "client": "Atelier Varenne",
+  "siren_client": "300199990",
+  "numero": "QM-1306",
+  "date": "2026-11-01",
+  "nature_operation": "biens",
+  "bon_de_commande": "BC-2026-418",
+  "lignes": [
+    {
+      "designation": "Pieds métal noir, lot de 4",
+      "quantite": 22,
+      "prix_unitaire": 27.5
+    },
+    {
+      "designation": "Remise fidélité 5 %",
+      "quantite": 1,
+      "prix_unitaire": -30.25
+    }
+  ],
+  "total_ht": 574.75,
+  "tva": 114.95,
+  "total_ttc": 689.7,
+  "iban": "FR76 0000 0000 0300 0000 0000 037",
+  "note_bas_de_page": "Paiement à 30 jours."
+}

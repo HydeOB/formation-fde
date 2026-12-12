@@ -1,0 +1,36 @@
+{
+  "dossier": 43,
+  "salarie": {
+    "matricule": "AV-158",
+    "poste": "Designer",
+    "service": "Création"
+  },
+  "deplacement": {
+    "ville": "Toulouse",
+    "debut": "2027-01-05",
+    "fin": "2027-01-08",
+    "motif": "Atelier avec un client"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-05",
+      "categorie": "hôtel",
+      "commercant": "Hôtel Garonne",
+      "montant": 375.0,
+      "detail": "3 nuits à 125 €",
+      "justificatif": "dossier_43_piece_1 (facture)",
+      "numero_tva": "FR81300066710"
+    },
+    {
+      "date": "2027-01-05",
+      "categorie": "avion",
+      "commercant": "Compagnie Azur",
+      "montant": 112.0,
+      "detail": "Paris - Toulouse, aller-retour, économique",
+      "justificatif": "dossier_43_piece_2 (facture)",
+      "numero_tva": "FR21300044477"
+    }
+  ],
+  "total": 487.0,
+  "commentaire": ""
+}

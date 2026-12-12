@@ -1,0 +1,114 @@
+{
+  "dossier": 44,
+  "salarie": {
+    "matricule": "AV-131",
+    "poste": "Technicien de pose",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Nantes",
+    "debut": "2027-01-04",
+    "fin": "2027-01-08",
+    "motif": "Pose de mobilier, chantier Estuaire"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-04",
+      "categorie": "repas",
+      "commercant": "Le Relais du Port",
+      "montant": 18.5,
+      "detail": "1 couvert",
+      "justificatif": "dossier_44_piece_1 (ticket)"
+    },
+    {
+      "date": "2027-01-05",
+      "categorie": "repas",
+      "commercant": "Le Relais du Port",
+      "montant": 18.5,
+      "detail": "1 couvert",
+      "justificatif": "dossier_44_piece_2 (ticket)"
+    },
+    {
+      "date": "2027-01-06",
+      "categorie": "repas",
+      "commercant": "Le Relais du Port",
+      "montant": 18.5,
+      "detail": "1 couvert",
+      "justificatif": "dossier_44_piece_3 (ticket)"
+    },
+    {
+      "date": "2027-01-07",
+      "categorie": "repas",
+      "commercant": "Le Relais du Port",
+      "montant": 18.5,
+      "detail": "1 couvert",
+      "justificatif": "dossier_44_piece_4 (ticket)"
+    },
+    {
+      "date": "2027-01-08",
+      "categorie": "repas",
+      "commercant": "Le Relais du Port",
+      "montant": 18.5,
+      "detail": "1 couvert",
+      "justificatif": "dossier_44_piece_5 (ticket)"
+    },
+    {
+      "date": "2027-01-04",
+      "categorie": "péage",
+      "commercant": "Autoroutes de l'Ouest",
+      "montant": 11.2,
+      "detail": "Trajet dépôt - chantier",
+      "justificatif": "dossier_44_piece_6 (ticket)"
+    },
+    {
+      "date": "2027-01-05",
+      "categorie": "péage",
+      "commercant": "Autoroutes de l'Ouest",
+      "montant": 11.2,
+      "detail": "Trajet dépôt - chantier",
+      "justificatif": "dossier_44_piece_7 (ticket)"
+    },
+    {
+      "date": "2027-01-06",
+      "categorie": "péage",
+      "commercant": "Autoroutes de l'Ouest",
+      "montant": 11.2,
+      "detail": "Trajet dépôt - chantier",
+      "justificatif": "dossier_44_piece_8 (ticket)"
+    },
+    {
+      "date": "2027-01-07",
+      "categorie": "péage",
+      "commercant": "Autoroutes de l'Ouest",
+      "montant": 11.2,
+      "detail": "Trajet dépôt - chantier",
+      "justificatif": "dossier_44_piece_9 (ticket)"
+    },
+    {
+      "date": "2027-01-08",
+      "categorie": "péage",
+      "commercant": "Autoroutes de l'Ouest",
+      "montant": 11.2,
+      "detail": "Trajet dépôt - chantier",
+      "justificatif": "dossier_44_piece_10 (ticket)"
+    },
+    {
+      "date": "2027-01-04",
+      "categorie": "parking",
+      "commercant": "Parking du Centre",
+      "montant": 9.0,
+      "detail": "Journée",
+      "justificatif": "dossier_44_piece_11 (ticket)"
+    },
+    {
+      "date": "2027-01-05",
+      "categorie": "parking",
+      "commercant": "Parking du Centre",
+      "montant": 9.0,
+      "detail": "Journée",
+      "justificatif": "dossier_44_piece_12 (ticket)"
+    }
+  ],
+  "total": 166.5,
+  "commentaire": "Une semaine de chantier"
+}

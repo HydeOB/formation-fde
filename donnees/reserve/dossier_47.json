@@ -1,0 +1,27 @@
+{
+  "dossier": 47,
+  "salarie": {
+    "matricule": "AV-104",
+    "poste": "Commercial",
+    "service": "Ventes"
+  },
+  "deplacement": {
+    "ville": "Paris",
+    "debut": "2027-01-05",
+    "fin": "2027-01-05",
+    "motif": "Déjeuner avec un prospect"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-05",
+      "categorie": "repas",
+      "commercant": "Le Comptoir Vert",
+      "montant": 104.0,
+      "detail": "2 couverts",
+      "justificatif": "dossier_47_piece_1 (facture)",
+      "numero_tva": "FR38300014833"
+    }
+  ],
+  "total": 104.0,
+  "commentaire": "Invité : Hugo Lemaire, société Bureaux Clairs"
+}

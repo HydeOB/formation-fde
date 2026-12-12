@@ -1,0 +1,26 @@
+{
+  "dossier": 53,
+  "salarie": {
+    "matricule": "AV-163",
+    "poste": "Acheteur",
+    "service": "Achats"
+  },
+  "deplacement": {
+    "ville": "Metz",
+    "debut": "2027-01-12",
+    "fin": "2027-01-12",
+    "motif": "Achat pour un prototype"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-12",
+      "categorie": "fournitures",
+      "commercant": "Moselle Découpe Laser",
+      "montant": 342.0,
+      "detail": "Panneaux découpés",
+      "justificatif": "dossier_53_piece_1 (facture)"
+    }
+  ],
+  "total": 342.0,
+  "commentaire": ""
+}

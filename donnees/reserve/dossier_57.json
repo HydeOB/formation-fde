@@ -1,0 +1,26 @@
+{
+  "dossier": 57,
+  "salarie": {
+    "matricule": "AV-131",
+    "poste": "Technicien de pose",
+    "service": "Chantiers"
+  },
+  "deplacement": {
+    "ville": "Rouen",
+    "debut": "2027-01-15",
+    "fin": "2027-01-15",
+    "motif": "Pose de mobilier"
+  },
+  "depenses": [
+    {
+      "date": "2027-01-15",
+      "categorie": "repas",
+      "commercant": "Le Vieux Marché",
+      "montant": 21.0,
+      "detail": "1 couvert",
+      "justificatif": "dossier_57_piece_1 (ticket illisible)"
+    }
+  ],
+  "total": 21.0,
+  "commentaire": ""
+}
