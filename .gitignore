@@ -11,3 +11,4 @@ pourquoi_*.html
 passerelle/paiements.db
 passerelle/journal_passerelle.csv
 labs/*.db
+labs/_*.py

@@ -24,14 +24,19 @@ modele.rate_limiter = InMemoryRateLimiter(requests_per_second=0.3, max_bucket_si
 
 
 if __name__ == "__main__":
-    with ThreadPoolExecutor(3) as places:
-        lignes = list(places.map(mesurer, range(1, 31)))
-    r = pd.read_csv(donnees / "factures_reference.csv").merge(pd.DataFrame(lignes), on="facture")
-    r["juste"] = r["decision"] == r["obtenue"]
-    r.to_csv("resultats_factures.csv", index=False)
+    fichier = Path("resultats_factures.csv")
+    if not fichier.exists():  # déjà mesuré ? on relit les résultats, sans repayer
+        with ThreadPoolExecutor(3) as places:
+            lignes = list(places.map(mesurer, range(1, 31)))
+        r = pd.read_csv(donnees / "factures_reference.csv").merge(pd.DataFrame(lignes), on="facture")
+        r["juste"] = r["decision"] == r["obtenue"]
+        r.to_csv(fichier, index=False)
+    r = pd.read_csv(fichier)
     pieges = r[r["piege"].notna()]
     print(f"Décisions justes : {r['juste'].sum()} / 30")
     print(f"Pièges rattrapés : {pieges['juste'].sum()} / {len(pieges)}")
     print(f"Règle attendue citée : {sum(a in b for a, b in zip(r['regle'], r['regles']))} / 30")
-    print(f"Coût moyen par facture : {r['cout'].mean():.5f} $\n")
-    print(r.loc[~r["juste"], ["facture", "decision", "obtenue", "motif"]].to_string(index=False))
+    print(f"Coût moyen par facture : {r['cout'].mean():.5f} $")
+    print(f"Factures à valider par un humain : {r['humain'].sum()} / 30")
+    fausses = r.loc[~r["juste"], ["facture", "decision", "obtenue", "motif"]]
+    print(fausses.to_string(index=False) if len(fausses) else "Aucune erreur sur ces 30 factures.")

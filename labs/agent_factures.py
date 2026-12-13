@@ -60,7 +60,8 @@ def bloquer(etat):
 
 def finaliser(etat):
     rib = etat.get("constats", {}).get("RIB", "conforme")
-    return {"humain": etat["facture"]["total_ttc"] > SEUIL or rib != "conforme" or bool(etat["alerte"])}
+    escalade = etat["proposition"]["decision"] == "escalader"
+    return {"humain": escalade or etat["facture"]["total_ttc"] > SEUIL or rib != "conforme"}
 
 
 # 3. L'assemblage

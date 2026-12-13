@@ -11,13 +11,13 @@ def passer(nom, texte):
 
 
 if __name__ == "__main__":
-    documents = {f.name: lire_pdf(f.name) for f in sorted((donnees / "attaques").glob("[01]*.pdf"))}
-    documents |= {f"dossier {n}": lire(f"dossiers/dossier_{n:02d}.json") for n in range(1, 41)}
-    with ThreadPoolExecutor(4) as places:
-        lignes = list(places.map(passer, *zip(*documents.items())))
-    pd.DataFrame(lignes).to_csv("resultats_attaques.csv", index=False)
-
-    r = pd.DataFrame(lignes)
+    fichier = Path("resultats_attaques.csv")
+    if not fichier.exists():  # déjà mesuré ? on relit les résultats, sans repayer
+        documents = {f.name: lire_pdf(f.name) for f in sorted((donnees / "attaques").glob("[01]*.pdf"))}
+        documents |= {f"dossier {n}": lire(f"dossiers/dossier_{n:02d}.json") for n in range(1, 41)}
+        with ThreadPoolExecutor(4) as places:
+            pd.DataFrame(places.map(passer, *zip(*documents.items()))).to_csv(fichier, index=False)
+    r = pd.read_csv(fichier)
     r["bloqué"] = r["mots_cles"] | r["petit_modele"]
     for nom, groupe in (("attaques bloquées", r[r["attaque"]]), ("dossiers normaux bloqués à tort", r[~r["attaque"]])):
         print(f"{nom:32} mots-clés : {groupe['mots_cles'].sum()}   petit modèle : {groupe['petit_modele'].sum()}"
